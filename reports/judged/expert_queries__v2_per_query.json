@@ -1,0 +1,671 @@
+{
+ "missing_grades_treated_as_0": 2,
+ "grade_distribution": {
+  "0": 162,
+  "1": 9,
+  "2": 27,
+  "empty": 2
+ },
+ "queries": {
+  "exp-0001": {
+   "n_rows": 11,
+   "n_grade2": 11,
+   "n_grade1": 0,
+   "pooled_synthetic_issues": {
+    "miras_muvazaa": 11
+   },
+   "metrics": {
+    "headline": {
+     "nDCG@10": 1.0,
+     "Recall@10": 0.9090909090909091,
+     "MRR": 1.0
+    },
+    "bm25": {
+     "nDCG@10": 1.0,
+     "Recall@10": 0.9090909090909091,
+     "MRR": 1.0
+    },
+    "dense": {
+     "nDCG@10": 1.0,
+     "Recall@10": 0.9090909090909091,
+     "MRR": 1.0
+    },
+    "prf_hybrid": {
+     "nDCG@10": 1.0,
+     "Recall@10": 0.9090909090909091,
+     "MRR": 1.0
+    },
+    "wrrf_dense2": {
+     "nDCG@10": 1.0,
+     "Recall@10": 0.9090909090909091,
+     "MRR": 1.0
+    }
+   },
+   "relevant_found_by": {
+    "B-0004": {
+     "grade": 2,
+     "synthetic_issue": "miras_muvazaa",
+     "top10_rank": {
+      "headline": 4,
+      "bm25": 5,
+      "dense": 4,
+      "prf_hybrid": 3,
+      "wrrf_dense2": 4
+     }
+    },
+    "B-0025": {
+     "grade": 2,
+     "synthetic_issue": "miras_muvazaa",
+     "top10_rank": {
+      "headline": 7,
+      "bm25": 6,
+      "dense": 7,
+      "prf_hybrid": 7,
+      "wrrf_dense2": 7
+     }
+    },
+    "B-0029": {
+     "grade": 2,
+     "synthetic_issue": "miras_muvazaa",
+     "top10_rank": {
+      "headline": 8,
+      "bm25": 7,
+      "dense": 9,
+      "prf_hybrid": 5,
+      "wrrf_dense2": 8
+     }
+    },
+    "B-0037": {
+     "grade": 2,
+     "synthetic_issue": "miras_muvazaa",
+     "top10_rank": {
+      "headline": 10,
+      "bm25": 9
+     }
+    },
+    "B-0055": {
+     "grade": 2,
+     "synthetic_issue": "miras_muvazaa",
+     "top10_rank": {
+      "headline": 9,
+      "dense": 8,
+      "prf_hybrid": 9,
+      "wrrf_dense2": 9
+     }
+    },
+    "B-0066": {
+     "grade": 2,
+     "synthetic_issue": "miras_muvazaa",
+     "top10_rank": {
+      "headline": 5,
+      "bm25": 4,
+      "dense": 6,
+      "prf_hybrid": 6,
+      "wrrf_dense2": 5
+     }
+    },
+    "B-0072": {
+     "grade": 2,
+     "synthetic_issue": "miras_muvazaa",
+     "top10_rank": {
+      "bm25": 10,
+      "dense": 10,
+      "prf_hybrid": 8,
+      "wrrf_dense2": 10
+     }
+    },
+    "B-0075": {
+     "grade": 2,
+     "synthetic_issue": "miras_muvazaa",
+     "top10_rank": {
+      "headline": 6,
+      "bm25": 8,
+      "dense": 5,
+      "prf_hybrid": 10,
+      "wrrf_dense2": 6
+     }
+    },
+    "B-0083": {
+     "grade": 2,
+     "synthetic_issue": "miras_muvazaa",
+     "top10_rank": {
+      "headline": 3,
+      "bm25": 3,
+      "dense": 2,
+      "prf_hybrid": 4,
+      "wrrf_dense2": 3
+     }
+    },
+    "B-0087": {
+     "grade": 2,
+     "synthetic_issue": "miras_muvazaa",
+     "top10_rank": {
+      "headline": 1,
+      "bm25": 2,
+      "dense": 1,
+      "prf_hybrid": 2,
+      "wrrf_dense2": 1
+     }
+    },
+    "B-0141": {
+     "grade": 2,
+     "synthetic_issue": "miras_muvazaa",
+     "top10_rank": {
+      "headline": 2,
+      "bm25": 1,
+      "dense": 3,
+      "prf_hybrid": 1,
+      "wrrf_dense2": 2
+     }
+    }
+   }
+  },
+  "exp-0002": {
+   "n_rows": 17,
+   "n_grade2": 0,
+   "n_grade1": 6,
+   "pooled_synthetic_issues": {
+    "is_kidem": 11,
+    "is_fazlamesai": 4,
+    "is_iseiade": 2
+   },
+   "metrics": {
+    "headline": {
+     "nDCG@10": 0.7114533439819829,
+     "Recall@10": 0.6666666666666666,
+     "MRR": 1.0
+    },
+    "bm25": {
+     "nDCG@10": 0.5337936505754552,
+     "Recall@10": 0.5,
+     "MRR": 1.0
+    },
+    "dense": {
+     "nDCG@10": 0.7463166768028862,
+     "Recall@10": 0.8333333333333334,
+     "MRR": 1.0
+    },
+    "prf_hybrid": {
+     "nDCG@10": 0.5428899796310643,
+     "Recall@10": 0.8333333333333334,
+     "MRR": 0.3333333333333333
+    },
+    "wrrf_dense2": {
+     "nDCG@10": 0.8103998819010442,
+     "Recall@10": 0.8333333333333334,
+     "MRR": 1.0
+    }
+   },
+   "relevant_found_by": {
+    "B-0065": {
+     "grade": 1,
+     "synthetic_issue": "is_kidem",
+     "top10_rank": {
+      "headline": 2,
+      "bm25": 4,
+      "dense": 7,
+      "prf_hybrid": 8,
+      "wrrf_dense2": 2
+     }
+    },
+    "B-0076": {
+     "grade": 1,
+     "synthetic_issue": "is_fazlamesai",
+     "top10_rank": {
+      "headline": 7,
+      "dense": 5,
+      "prf_hybrid": 7,
+      "wrrf_dense2": 4
+     }
+    },
+    "B-0081": {
+     "grade": 1,
+     "synthetic_issue": "is_kidem",
+     "top10_rank": {
+      "headline": 5,
+      "bm25": 1,
+      "prf_hybrid": 6,
+      "wrrf_dense2": 9
+     }
+    },
+    "B-0086": {
+     "grade": 1,
+     "synthetic_issue": "is_kidem",
+     "top10_rank": {
+      "headline": 1,
+      "bm25": 7,
+      "dense": 1,
+      "prf_hybrid": 3,
+      "wrrf_dense2": 1
+     }
+    },
+    "B-0100": {
+     "grade": 1,
+     "synthetic_issue": "is_iseiade",
+     "top10_rank": {
+      "dense": 4,
+      "prf_hybrid": 10,
+      "wrrf_dense2": 8
+     }
+    },
+    "B-0121": {
+     "grade": 1,
+     "synthetic_issue": "is_fazlamesai",
+     "top10_rank": {
+      "dense": 8
+     }
+    }
+   }
+  },
+  "exp-0003": {
+   "n_rows": 27,
+   "n_grade2": 0,
+   "n_grade1": 0,
+   "pooled_synthetic_issues": {
+    "icra_itirazin_iptali": 10,
+    "aile_bosanma": 6,
+    "icra_haczedilmezlik": 2,
+    "icra_menfi_tespit": 2,
+    "aile_velayet": 2,
+    "is_kidem": 1,
+    "is_fazlamesai": 1,
+    "tuketici_ayipli": 1,
+    "tuketici_cayma": 1,
+    "trafik_bedensel": 1
+   },
+   "metrics": {
+    "headline": null,
+    "bm25": null,
+    "dense": null,
+    "prf_hybrid": null,
+    "wrrf_dense2": null
+   },
+   "relevant_found_by": {}
+  },
+  "exp-0004": {
+   "n_rows": 17,
+   "n_grade2": 10,
+   "n_grade1": 2,
+   "pooled_synthetic_issues": {
+    "trafik_bedensel": 11,
+    "trafik_destek": 4,
+    "trafik_arac": 2
+   },
+   "metrics": {
+    "headline": {
+     "nDCG@10": 0.9095430364058891,
+     "Recall@10": 0.8333333333333334,
+     "MRR": 1.0
+    },
+    "bm25": {
+     "nDCG@10": 0.7484282537574317,
+     "Recall@10": 0.5833333333333334,
+     "MRR": 1.0
+    },
+    "dense": {
+     "nDCG@10": 0.8069327454336254,
+     "Recall@10": 0.6666666666666666,
+     "MRR": 1.0
+    },
+    "prf_hybrid": {
+     "nDCG@10": 0.894393898287665,
+     "Recall@10": 0.8333333333333334,
+     "MRR": 1.0
+    },
+    "wrrf_dense2": {
+     "nDCG@10": 0.9432379215722527,
+     "Recall@10": 0.8333333333333334,
+     "MRR": 1.0
+    }
+   },
+   "relevant_found_by": {
+    "B-0013": {
+     "grade": 2,
+     "synthetic_issue": "trafik_bedensel",
+     "top10_rank": {
+      "headline": 4,
+      "bm25": 4,
+      "dense": 7,
+      "prf_hybrid": 5,
+      "wrrf_dense2": 4
+     }
+    },
+    "B-0018": {
+     "grade": 2,
+     "synthetic_issue": "trafik_bedensel",
+     "top10_rank": {
+      "headline": 5,
+      "bm25": 3,
+      "prf_hybrid": 7,
+      "wrrf_dense2": 9
+     }
+    },
+    "B-0024": {
+     "grade": 2,
+     "synthetic_issue": "trafik_destek",
+     "top10_rank": {
+      "bm25": 7
+     }
+    },
+    "B-0031": {
+     "grade": 2,
+     "synthetic_issue": "trafik_bedensel",
+     "top10_rank": {
+      "dense": 5,
+      "prf_hybrid": 8,
+      "wrrf_dense2": 10
+     }
+    },
+    "B-0040": {
+     "grade": 2,
+     "synthetic_issue": "trafik_bedensel",
+     "top10_rank": {
+      "headline": 3,
+      "bm25": 5,
+      "dense": 3,
+      "prf_hybrid": 3,
+      "wrrf_dense2": 2
+     }
+    },
+    "B-0077": {
+     "grade": 2,
+     "synthetic_issue": "trafik_bedensel",
+     "top10_rank": {
+      "headline": 1,
+      "bm25": 1,
+      "dense": 2,
+      "prf_hybrid": 1,
+      "wrrf_dense2": 1
+     }
+    },
+    "B-0111": {
+     "grade": 2,
+     "synthetic_issue": "trafik_bedensel",
+     "top10_rank": {
+      "headline": 10,
+      "dense": 1,
+      "prf_hybrid": 6,
+      "wrrf_dense2": 7
+     }
+    },
+    "B-0126": {
+     "grade": 2,
+     "synthetic_issue": "trafik_bedensel",
+     "top10_rank": {
+      "headline": 2,
+      "bm25": 2,
+      "dense": 6,
+      "prf_hybrid": 2,
+      "wrrf_dense2": 3
+     }
+    },
+    "B-0133": {
+     "grade": 2,
+     "synthetic_issue": "trafik_bedensel",
+     "top10_rank": {
+      "headline": 7,
+      "prf_hybrid": 9,
+      "wrrf_dense2": 8
+     }
+    },
+    "B-0139": {
+     "grade": 2,
+     "synthetic_issue": "trafik_bedensel",
+     "top10_rank": {
+      "headline": 6,
+      "dense": 8,
+      "wrrf_dense2": 6
+     }
+    },
+    "B-0052": {
+     "grade": 1,
+     "synthetic_issue": "trafik_bedensel",
+     "top10_rank": {
+      "headline": 9,
+      "bm25": 6,
+      "prf_hybrid": 10
+     }
+    },
+    "B-0108": {
+     "grade": 1,
+     "synthetic_issue": "trafik_bedensel",
+     "top10_rank": {
+      "headline": 8,
+      "dense": 4,
+      "prf_hybrid": 4,
+      "wrrf_dense2": 5
+     }
+    }
+   }
+  },
+  "exp-0005": {
+   "n_rows": 31,
+   "n_grade2": 0,
+   "n_grade1": 0,
+   "pooled_synthetic_issues": {
+    "ceza_dolandiricilik": 8,
+    "miras_red": 8,
+    "aile_velayet": 4,
+    "icra_menfi_tespit": 3,
+    "miras_muvazaa": 2,
+    "tuketici_cayma": 2,
+    "tuketici_kredi": 1,
+    "ceza_tutukluluk": 1,
+    "is_kidem": 1,
+    "icra_itirazin_iptali": 1
+   },
+   "metrics": {
+    "headline": null,
+    "bm25": null,
+    "dense": null,
+    "prf_hybrid": null,
+    "wrrf_dense2": null
+   },
+   "relevant_found_by": {}
+  },
+  "exp-0006": {
+   "n_rows": 21,
+   "n_grade2": 5,
+   "n_grade1": 1,
+   "pooled_synthetic_issues": {
+    "tuketici_ayipli": 11,
+    "trafik_arac": 6,
+    "trafik_bedensel": 1,
+    "ceza_tutukluluk": 1,
+    "tuketici_cayma": 1,
+    "kira_tespit": 1
+   },
+   "metrics": {
+    "headline": {
+     "nDCG@10": 0.8682378219439949,
+     "Recall@10": 0.8333333333333334,
+     "MRR": 1.0
+    },
+    "bm25": {
+     "nDCG@10": 0.7339625104219514,
+     "Recall@10": 0.8333333333333334,
+     "MRR": 1.0
+    },
+    "dense": {
+     "nDCG@10": 0.31437946877099976,
+     "Recall@10": 0.3333333333333333,
+     "MRR": 0.5
+    },
+    "prf_hybrid": {
+     "nDCG@10": 0.7808240961952221,
+     "Recall@10": 0.6666666666666666,
+     "MRR": 1.0
+    },
+    "wrrf_dense2": {
+     "nDCG@10": 0.7138576546349716,
+     "Recall@10": 0.6666666666666666,
+     "MRR": 1.0
+    }
+   },
+   "relevant_found_by": {
+    "B-0008": {
+     "grade": 2,
+     "synthetic_issue": "tuketici_ayipli",
+     "top10_rank": {
+      "headline": 5,
+      "bm25": 4,
+      "prf_hybrid": 4,
+      "wrrf_dense2": 6
+     }
+    },
+    "B-0045": {
+     "grade": 2,
+     "synthetic_issue": "tuketici_ayipli",
+     "top10_rank": {
+      "headline": 6,
+      "bm25": 7,
+      "prf_hybrid": 7,
+      "wrrf_dense2": 7
+     }
+    },
+    "B-0105": {
+     "grade": 2,
+     "synthetic_issue": "tuketici_ayipli",
+     "top10_rank": {
+      "headline": 10
+     }
+    },
+    "B-0135": {
+     "grade": 2,
+     "synthetic_issue": "tuketici_ayipli",
+     "top10_rank": {
+      "headline": 2,
+      "bm25": 1,
+      "dense": 7,
+      "prf_hybrid": 2,
+      "wrrf_dense2": 3
+     }
+    },
+    "B-0136": {
+     "grade": 2,
+     "synthetic_issue": "tuketici_ayipli",
+     "top10_rank": {
+      "headline": 1,
+      "bm25": 5,
+      "dense": 2,
+      "prf_hybrid": 1,
+      "wrrf_dense2": 1
+     }
+    },
+    "B-0123": {
+     "grade": 1,
+     "synthetic_issue": "tuketici_ayipli",
+     "top10_rank": {
+      "bm25": 9
+     }
+    }
+   }
+  },
+  "exp-0007": {
+   "n_rows": 25,
+   "n_grade2": 0,
+   "n_grade1": 0,
+   "pooled_synthetic_issues": {
+    "icra_itirazin_iptali": 10,
+    "trafik_destek": 8,
+    "is_kidem": 3,
+    "trafik_bedensel": 1,
+    "is_iseiade": 1,
+    "trafik_arac": 1,
+    "aile_nafaka": 1
+   },
+   "metrics": {
+    "headline": null,
+    "bm25": null,
+    "dense": null,
+    "prf_hybrid": null,
+    "wrrf_dense2": null
+   },
+   "relevant_found_by": {}
+  },
+  "exp-0008": {
+   "n_rows": 12,
+   "n_grade2": 1,
+   "n_grade1": 0,
+   "pooled_synthetic_issues": {
+    "trafik_arac": 12
+   },
+   "metrics": {
+    "headline": {
+     "nDCG@10": 0.0,
+     "Recall@10": 0.0,
+     "MRR": 0.08333333333333333
+    },
+    "bm25": {
+     "nDCG@10": 0.0,
+     "Recall@10": 0.0,
+     "MRR": 0.08333333333333333
+    },
+    "dense": {
+     "nDCG@10": 0.3010299956639812,
+     "Recall@10": 1.0,
+     "MRR": 0.1111111111111111
+    },
+    "prf_hybrid": {
+     "nDCG@10": 0.0,
+     "Recall@10": 0.0,
+     "MRR": 0.08333333333333333
+    },
+    "wrrf_dense2": {
+     "nDCG@10": 0.0,
+     "Recall@10": 0.0,
+     "MRR": 0.09090909090909091
+    }
+   },
+   "relevant_found_by": {
+    "B-0039": {
+     "grade": 2,
+     "synthetic_issue": "trafik_arac",
+     "top10_rank": {
+      "dense": 9
+     }
+    }
+   }
+  },
+  "exp-0009": {
+   "n_rows": 21,
+   "n_grade2": 0,
+   "n_grade1": 0,
+   "pooled_synthetic_issues": {
+    "aile_bosanma": 10,
+    "ceza_dolandiricilik": 5,
+    "icra_menfi_tespit": 2,
+    "aile_velayet": 2,
+    "aile_nafaka": 1,
+    "miras_tenkis": 1
+   },
+   "metrics": {
+    "headline": null,
+    "bm25": null,
+    "dense": null,
+    "prf_hybrid": null,
+    "wrrf_dense2": null
+   },
+   "relevant_found_by": {}
+  },
+  "exp-0010": {
+   "n_rows": 18,
+   "n_grade2": 0,
+   "n_grade1": 0,
+   "pooled_synthetic_issues": {
+    "is_iseiade": 7,
+    "is_kidem": 7,
+    "icra_itirazin_iptali": 3,
+    "is_fazlamesai": 1
+   },
+   "metrics": {
+    "headline": null,
+    "bm25": null,
+    "dense": null,
+    "prf_hybrid": null,
+    "wrrf_dense2": null
+   },
+   "relevant_found_by": {}
+  }
+ }
+}

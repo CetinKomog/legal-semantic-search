@@ -1,0 +1,4 @@
+// Expert query template. Copy to expert_queries.jsonl and add one query per line.
+// Fields are described in docs/query_format.md. Only query_id, text and source are required.
+{"query_id": "exp-0001", "text": "Kiracı ihtara rağmen ödemedi, tahliye için dava açma süresi kaçırıldı mı?", "source": "expert", "author": "", "domain": "kira", "query_type": "fact_narrative", "hard_case": "none", "relevant_issues": {"kira_temerrut": 2}, "relevant_docs": {}, "trap_issues": [], "notes": "example - replace"}
+{"query_id": "exp-0002", "text": "İşçinin haklı nedenle derhal feshinde ihbar tazminatı istenebilir mi?", "source": "expert", "author": "", "domain": "is", "query_type": "concept", "hard_case": "none", "relevant_issues": {}, "relevant_docs": {}, "trap_issues": [], "notes": "example of an unjudged query"}

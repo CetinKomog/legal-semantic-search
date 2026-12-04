@@ -1,0 +1,18 @@
+{
+  "generator_version": "0.2.0",
+  "seed": 42,
+  "version": 2,
+  "docs_per_issue": 14,
+  "secondary_issue_prob": 0.35,
+  "procedural_short_prob": 0.08,
+  "trap_injection_prob": 0.6,
+  "diacritics_strip_prob": 0.07,
+  "hyphenation_prob": 0.15,
+  "repeat_facts_prob": 0.5,
+  "min_noise_paragraphs": 1,
+  "max_noise_paragraphs": 9,
+  "length_median": 850,
+  "length_sigma": 0.7,
+  "length_min": 300,
+  "length_max": 3000
+}

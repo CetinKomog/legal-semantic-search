@@ -1,0 +1,52 @@
+# Experiment grid for the synthetic v1 corpus.
+# Protocol: every configuration is scored on DEV queries only; the best configuration per
+# family (by dev nDCG@10) is then evaluated once on TEST. Test numbers of non-selected
+# configurations are never computed or looked at.
+
+data_dir: data/synthetic/v1
+split_file: queries/split_v1.json
+results_file: reports/results_v1.json
+selection_metric: nDCG@10
+rank_depth: 100
+bootstrap: {n_boot: 5000, seed: 0}
+
+chunkings:
+  whole: {strategy: whole}
+  fixed200: {strategy: fixed, size: 200, overlap: 50}
+  fixed100: {strategy: fixed, size: 100, overlap: 25}
+  para200: {strategy: paragraph, max_words: 200, overlap: 30}
+
+families:
+  bm25:
+    type: bm25
+    chunking: [whole, fixed200, fixed100, para200]
+    k1: [0.9, 1.2, 1.5, 2.0]
+    b: [0.4, 0.75, 0.9]
+    stem_prefix: [null, 5]
+  tfidf:
+    type: tfidf
+    chunking: [whole, fixed200, fixed100, para200]
+    stem_prefix: [null, 5]
+  dense-e5-small:
+    type: dense
+    model: e5-small
+    chunking: [whole, fixed200, fixed100, para200]
+  dense-e5-base:
+    type: dense
+    model: e5-base
+    chunking: [whole, fixed200, fixed100, para200]
+  dense-minilm-l12:
+    type: dense
+    model: minilm-l12
+    chunking: [whole, fixed200, fixed100, para200]
+  dense-bert-tr-nli:
+    type: dense
+    model: bert-tr-nli
+    chunking: [whole, fixed200, fixed100, para200]
+
+# Hybrid (headline, pre-specified before looking at test): RRF of the dev-selected bm25 config and
+# the dev-selected dense-e5-small config. Nothing about the fusion is tuned (k = 60, the common
+# default). The fusion with the dev-best dense family is reported as an ablation only.
+hybrid:
+  rrf_k: 60
+  dense_member: dense-e5-small

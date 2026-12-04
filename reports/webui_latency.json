@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "corpus": "data/synthetic/v2 (SYNTHETIC, 336 documents)",
+  "queries": "110 v2 test queries",
+  "repeats": 3,
+  "endpoint": "/api/search?mode=hybrid&k=10",
+  "cpu": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+  "python": "3.13.7",
+  "note": "single client, sequential requests, after one warm-up pass"
+ },
+ "results": {
+  "no_filter": {
+   "n_requests": 330,
+   "median_ms": 45.37935002008453,
+   "p90_ms": 53.81589999888092,
+   "mean_ms": 46.36424454669891,
+   "max_ms": 73.77540005836636
+  },
+  "filter_chamber_type_Hukuk": {
+   "n_requests": 330,
+   "median_ms": 44.441199919674546,
+   "p90_ms": 52.74069996085018,
+   "mean_ms": 45.74321000342906,
+   "max_ms": 162.17390005476773
+  }
+ }
+}

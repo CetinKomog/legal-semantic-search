@@ -1,0 +1,3949 @@
+{
+ "criteria": {
+  "ndcg10_below": 0.5,
+  "first_rel_rank_above": 3
+ },
+ "queries": [
+  {
+   "query_id": "syn-q-0006",
+   "group": "lexical_gap",
+   "text": "On yıl çalıştığım fabrikadan bir gün sebep göstermeden kapıya koydular, hangi paraları alabilirim?",
+   "query_type": "lay_paraphrase",
+   "relevant_issues": {
+    "is_kidem": 2
+   },
+   "trap_issues": [],
+   "ndcg10": 0.7506372960520509,
+   "first_rel_hybrid": 1,
+   "first_rel_bm25": 1,
+   "first_rel_dense": 6,
+   "n_rel_top10": 7,
+   "n_trap_top10": 0,
+   "wrong_issues_top10": [
+    [
+     "tuketici_cayma",
+     3
+    ]
+   ],
+   "wrong_domain_top10": 3,
+   "top5": [
+    {
+     "doc_id": "syn-d-0041",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "is_kidem",
+     "doc_kind": "full",
+     "domain": "is"
+    },
+    {
+     "doc_id": "syn-d-0204",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "is_kidem",
+     "doc_kind": "full",
+     "domain": "is"
+    },
+    {
+     "doc_id": "syn-d-0225",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "is_kidem",
+     "doc_kind": "full",
+     "domain": "is"
+    },
+    {
+     "doc_id": "syn-d-0193",
+     "grade": 0,
+     "trap": false,
+     "primary_issue": "tuketici_cayma",
+     "doc_kind": "full",
+     "domain": "tuketici"
+    },
+    {
+     "doc_id": "syn-d-0156",
+     "grade": 0,
+     "trap": false,
+     "primary_issue": "tuketici_cayma",
+     "doc_kind": "full",
+     "domain": "tuketici"
+    }
+   ],
+   "failed": false
+  },
+  {
+   "query_id": "syn-q-0014",
+   "group": "lexical_gap",
+   "text": "Her gün akşam dokuza kadar çalıştırıldım, cumartesileri de gittim ama ekstra saatlerin parasını hiç vermediler.",
+   "query_type": "lay_paraphrase",
+   "relevant_issues": {
+    "is_fazlamesai": 2
+   },
+   "trap_issues": [],
+   "ndcg10": 0.9575861412006988,
+   "first_rel_hybrid": 1,
+   "first_rel_bm25": 1,
+   "first_rel_dense": 1,
+   "n_rel_top10": 10,
+   "n_trap_top10": 0,
+   "wrong_issues_top10": [],
+   "wrong_domain_top10": 0,
+   "top5": [
+    {
+     "doc_id": "syn-d-0315",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "is_fazlamesai",
+     "doc_kind": "full",
+     "domain": "is"
+    },
+    {
+     "doc_id": "syn-d-0203",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "is_fazlamesai",
+     "doc_kind": "full",
+     "domain": "is"
+    },
+    {
+     "doc_id": "syn-d-0085",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "is_fazlamesai",
+     "doc_kind": "full",
+     "domain": "is"
+    },
+    {
+     "doc_id": "syn-d-0323",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "is_fazlamesai",
+     "doc_kind": "full",
+     "domain": "is"
+    },
+    {
+     "doc_id": "syn-d-0181",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "is_fazlamesai",
+     "doc_kind": "full",
+     "domain": "is"
+    }
+   ],
+   "failed": false
+  },
+  {
+   "query_id": "syn-q-0018",
+   "group": "lexical_gap",
+   "text": "Evimde oturan kişi aylardır parasını yatırmıyor, notere mektup da çektim. Onu evden çıkarabilir miyim?",
+   "query_type": "lay_paraphrase",
+   "relevant_issues": {
+    "kira_temerrut": 2
+   },
+   "trap_issues": [],
+   "ndcg10": 0.5730379245414764,
+   "first_rel_hybrid": 1,
+   "first_rel_bm25": 6,
+   "first_rel_dense": 19,
+   "n_rel_top10": 5,
+   "n_trap_top10": 0,
+   "wrong_issues_top10": [
+    [
+     "is_kidem",
+     4
+    ],
+    [
+     "tuketici_kredi",
+     1
+    ]
+   ],
+   "wrong_domain_top10": 5,
+   "top5": [
+    {
+     "doc_id": "syn-d-0197",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_temerrut",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0283",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_temerrut",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0041",
+     "grade": 0,
+     "trap": false,
+     "primary_issue": "is_kidem",
+     "doc_kind": "full",
+     "domain": "is"
+    },
+    {
+     "doc_id": "syn-d-0277",
+     "grade": 0,
+     "trap": false,
+     "primary_issue": "is_kidem",
+     "doc_kind": "full",
+     "domain": "is"
+    },
+    {
+     "doc_id": "syn-d-0282",
+     "grade": 0,
+     "trap": false,
+     "primary_issue": "is_kidem",
+     "doc_kind": "full",
+     "domain": "is"
+    }
+   ],
+   "failed": false
+  },
+  {
+   "query_id": "syn-q-0022",
+   "group": "lexical_gap",
+   "text": "Ev sahibim oğlu evlenecek diye evden çıkmamı istiyor ama başka evleri de var, buna zorlanabilir miyim?",
+   "query_type": "lay_paraphrase",
+   "relevant_issues": {
+    "kira_ihtiyac": 2
+   },
+   "trap_issues": [],
+   "ndcg10": 0.8006937664098819,
+   "first_rel_hybrid": 1,
+   "first_rel_bm25": 1,
+   "first_rel_dense": 1,
+   "n_rel_top10": 7,
+   "n_trap_top10": 0,
+   "wrong_issues_top10": [
+    [
+     "is_kidem",
+     1
+    ],
+    [
+     "ceza_hirsizlik",
+     1
+    ],
+    [
+     "icra_haczedilmezlik",
+     1
+    ]
+   ],
+   "wrong_domain_top10": 3,
+   "top5": [
+    {
+     "doc_id": "syn-d-0106",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_ihtiyac",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0164",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_ihtiyac",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0031",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_ihtiyac",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0075",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_ihtiyac",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0119",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_ihtiyac",
+     "doc_kind": "full",
+     "domain": "kira"
+    }
+   ],
+   "failed": false
+  },
+  {
+   "query_id": "syn-q-0026",
+   "group": "lexical_gap",
+   "text": "Yedi yıldır aynı dairede oturuyorum, ev sahibi aylık ödememi mahkeme kararıyla iki katına çıkarmak istiyor.",
+   "query_type": "lay_paraphrase",
+   "relevant_issues": {
+    "kira_tespit": 2
+   },
+   "trap_issues": [],
+   "ndcg10": 0.06625422345438903,
+   "first_rel_hybrid": 9,
+   "first_rel_bm25": 14,
+   "first_rel_dense": 16,
+   "n_rel_top10": 1,
+   "n_trap_top10": 0,
+   "wrong_issues_top10": [
+    [
+     "kira_temerrut",
+     9
+    ]
+   ],
+   "wrong_domain_top10": 0,
+   "top5": [
+    {
+     "doc_id": "syn-d-0116",
+     "grade": 0,
+     "trap": false,
+     "primary_issue": "kira_temerrut",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0283",
+     "grade": 0,
+     "trap": false,
+     "primary_issue": "kira_temerrut",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0052",
+     "grade": 0,
+     "trap": false,
+     "primary_issue": "kira_temerrut",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0244",
+     "grade": 0,
+     "trap": false,
+     "primary_issue": "kira_temerrut",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0197",
+     "grade": 0,
+     "trap": false,
+     "primary_issue": "kira_temerrut",
+     "doc_kind": "full",
+     "domain": "kira"
+    }
+   ],
+   "failed": true
+  },
+  {
+   "query_id": "syn-q-0030",
+   "group": "lexical_gap",
+   "text": "Kocam bana el kaldırıyor ve ailemi aşağılıyor. Ayrılmak istiyorum, ayrıca yaşadıklarım için para da isteyebilir miyim?",
+   "query_type": "lay_paraphrase",
+   "relevant_issues": {
+    "aile_bosanma": 2
+   },
+   "trap_issues": [],
+   "ndcg10": 0.2985343793963739,
+   "first_rel_hybrid": 3,
+   "first_rel_bm25": 28,
+   "first_rel_dense": 1,
+   "n_rel_top10": 5,
+   "n_trap_top10": 0,
+   "wrong_issues_top10": [
+    [
+     "ceza_dolandiricilik",
+     2
+    ],
+    [
+     "aile_nafaka",
+     2
+    ],
+    [
+     "ceza_hirsizlik",
+     1
+    ]
+   ],
+   "wrong_domain_top10": 3,
+   "top5": [
+    {
+     "doc_id": "syn-d-0021",
+     "grade": 0,
+     "trap": false,
+     "primary_issue": "ceza_dolandiricilik",
+     "doc_kind": "full",
+     "domain": "ceza"
+    },
+    {
+     "doc_id": "syn-d-0086",
+     "grade": 0,
+     "trap": false,
+     "primary_issue": "ceza_dolandiricilik",
+     "doc_kind": "full",
+     "domain": "ceza"
+    },
+    {
+     "doc_id": "syn-d-0259",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "aile_bosanma",
+     "doc_kind": "full",
+     "domain": "aile"
+    },
+    {
+     "doc_id": "syn-d-0262",
+     "grade": 1,
+     "trap": false,
+     "primary_issue": "aile_nafaka",
+     "doc_kind": "full",
+     "domain": "aile"
+    },
+    {
+     "doc_id": "syn-d-0228",
+     "grade": 0,
+     "trap": false,
+     "primary_issue": "ceza_hirsizlik",
+     "doc_kind": "full",
+     "domain": "ceza"
+    }
+   ],
+   "failed": true
+  },
+  {
+   "query_id": "syn-q-0034",
+   "group": "lexical_gap",
+   "text": "Eşimden ayrılınca hiç param kalmayacak, çalışmıyorum. Eski eşim bana her ay geçimim için ödeme yapmak zorunda mı?",
+   "query_type": "lay_paraphrase",
+   "relevant_issues": {
+    "aile_nafaka": 2
+   },
+   "trap_issues": [],
+   "ndcg10": 0.6122496142821665,
+   "first_rel_hybrid": 1,
+   "first_rel_bm25": 1,
+   "first_rel_dense": 1,
+   "n_rel_top10": 5,
+   "n_trap_top10": 0,
+   "wrong_issues_top10": [
+    [
+     "kira_ihtiyac",
+     3
+    ],
+    [
+     "kira_temerrut",
+     1
+    ],
+    [
+     "miras_red",
+     1
+    ]
+   ],
+   "wrong_domain_top10": 5,
+   "top5": [
+    {
+     "doc_id": "syn-d-0267",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "aile_nafaka",
+     "doc_kind": "full",
+     "domain": "aile"
+    },
+    {
+     "doc_id": "syn-d-0073",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "aile_nafaka",
+     "doc_kind": "full",
+     "domain": "aile"
+    },
+    {
+     "doc_id": "syn-d-0075",
+     "grade": 0,
+     "trap": false,
+     "primary_issue": "kira_ihtiyac",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0190",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "aile_nafaka",
+     "doc_kind": "full",
+     "domain": "aile"
+    },
+    {
+     "doc_id": "syn-d-0205",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "aile_nafaka",
+     "doc_kind": "full",
+     "domain": "aile"
+    }
+   ],
+   "failed": false
+  },
+  {
+   "query_id": "syn-q-0038",
+   "group": "lexical_gap",
+   "text": "Ayrıldığım eşim oğlumuzla ilgilenmiyor, okula bile düzgün göndermiyor. Çocuğun benim yanımda kalmasını sağlayabilir miyim?",
+   "query_type": "lay_paraphrase",
+   "relevant_issues": {
+    "aile_velayet": 2
+   },
+   "trap_issues": [],
+   "ndcg10": 1.0,
+   "first_rel_hybrid": 1,
+   "first_rel_bm25": 12,
+   "first_rel_dense": 1,
+   "n_rel_top10": 10,
+   "n_trap_top10": 0,
+   "wrong_issues_top10": [],
+   "wrong_domain_top10": 0,
+   "top5": [
+    {
+     "doc_id": "syn-d-0284",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "aile_velayet",
+     "doc_kind": "full",
+     "domain": "aile"
+    },
+    {
+     "doc_id": "syn-d-0207",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "aile_velayet",
+     "doc_kind": "full",
+     "domain": "aile"
+    },
+    {
+     "doc_id": "syn-d-0278",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "aile_velayet",
+     "doc_kind": "full",
+     "domain": "aile"
+    },
+    {
+     "doc_id": "syn-d-0271",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "aile_velayet",
+     "doc_kind": "full",
+     "domain": "aile"
+    },
+    {
+     "doc_id": "syn-d-0019",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "aile_velayet",
+     "doc_kind": "full",
+     "domain": "aile"
+    }
+   ],
+   "failed": false
+  },
+  {
+   "query_id": "syn-q-0054",
+   "group": "lexical_gap",
+   "text": "Aldığım çamaşır makinesi ikinci ayında bozuldu, tamire götürdüm yine aynı sorun çıktı. Parasını geri alabilir miyim?",
+   "query_type": "lay_paraphrase",
+   "relevant_issues": {
+    "tuketici_ayipli": 2
+   },
+   "trap_issues": [],
+   "ndcg10": 0.45699707501773656,
+   "first_rel_hybrid": 1,
+   "first_rel_bm25": 1,
+   "first_rel_dense": 1,
+   "n_rel_top10": 4,
+   "n_trap_top10": 0,
+   "wrong_issues_top10": [
+    [
+     "ceza_hirsizlik",
+     3
+    ],
+    [
+     "tuketici_cayma",
+     2
+    ],
+    [
+     "ceza_dolandiricilik",
+     1
+    ]
+   ],
+   "wrong_domain_top10": 4,
+   "top5": [
+    {
+     "doc_id": "syn-d-0050",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "tuketici_ayipli",
+     "doc_kind": "full",
+     "domain": "tuketici"
+    },
+    {
+     "doc_id": "syn-d-0162",
+     "grade": 0,
+     "trap": false,
+     "primary_issue": "tuketici_cayma",
+     "doc_kind": "full",
+     "domain": "tuketici"
+    },
+    {
+     "doc_id": "syn-d-0091",
+     "grade": 0,
+     "trap": false,
+     "primary_issue": "tuketici_cayma",
+     "doc_kind": "full",
+     "domain": "tuketici"
+    },
+    {
+     "doc_id": "syn-d-0147",
+     "grade": 0,
+     "trap": false,
+     "primary_issue": "ceza_hirsizlik",
+     "doc_kind": "full",
+     "domain": "ceza"
+    },
+    {
+     "doc_id": "syn-d-0272",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "tuketici_ayipli",
+     "doc_kind": "full",
+     "domain": "tuketici"
+    }
+   ],
+   "failed": true
+  },
+  {
+   "query_id": "syn-q-0066",
+   "group": "lexical_gap",
+   "text": "Bana borcu olan firma, alacağım için başlattığım yasal süreci 'borcum yok' diyerek durdurdu. Parayı nasıl tahsil ederim?",
+   "query_type": "lay_paraphrase",
+   "relevant_issues": {
+    "icra_itirazin_iptali": 2
+   },
+   "trap_issues": [],
+   "ndcg10": 0.8512360941594272,
+   "first_rel_hybrid": 1,
+   "first_rel_bm25": 12,
+   "first_rel_dense": 1,
+   "n_rel_top10": 8,
+   "n_trap_top10": 0,
+   "wrong_issues_top10": [
+    [
+     "icra_menfi_tespit",
+     2
+    ]
+   ],
+   "wrong_domain_top10": 0,
+   "top5": [
+    {
+     "doc_id": "syn-d-0281",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "icra_itirazin_iptali",
+     "doc_kind": "full",
+     "domain": "icra"
+    },
+    {
+     "doc_id": "syn-d-0198",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "icra_itirazin_iptali",
+     "doc_kind": "full",
+     "domain": "icra"
+    },
+    {
+     "doc_id": "syn-d-0108",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "icra_itirazin_iptali",
+     "doc_kind": "full",
+     "domain": "icra"
+    },
+    {
+     "doc_id": "syn-d-0095",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "icra_itirazin_iptali",
+     "doc_kind": "full",
+     "domain": "icra"
+    },
+    {
+     "doc_id": "syn-d-0172",
+     "grade": 0,
+     "trap": false,
+     "primary_issue": "icra_menfi_tespit",
+     "doc_kind": "full",
+     "domain": "icra"
+    }
+   ],
+   "failed": false
+  },
+  {
+   "query_id": "syn-q-0070",
+   "group": "lexical_gap",
+   "text": "Benim yazmadığım ve altında benim olmayan bir isim bulunan bir kâğıda dayanarak benden para istiyorlar. Borcum olmadığını mahkemeye nasıl kanıtlatırım?",
+   "query_type": "lay_paraphrase",
+   "relevant_issues": {
+    "icra_menfi_tespit": 2
+   },
+   "trap_issues": [],
+   "ndcg10": 0.544221363816962,
+   "first_rel_hybrid": 1,
+   "first_rel_bm25": 30,
+   "first_rel_dense": 4,
+   "n_rel_top10": 5,
+   "n_trap_top10": 0,
+   "wrong_issues_top10": [
+    [
+     "ceza_dolandiricilik",
+     5
+    ]
+   ],
+   "wrong_domain_top10": 5,
+   "top5": [
+    {
+     "doc_id": "syn-d-0330",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "icra_menfi_tespit",
+     "doc_kind": "full",
+     "domain": "icra"
+    },
+    {
+     "doc_id": "syn-d-0325",
+     "grade": 0,
+     "trap": false,
+     "primary_issue": "ceza_dolandiricilik",
+     "doc_kind": "full",
+     "domain": "ceza"
+    },
+    {
+     "doc_id": "syn-d-0217",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "icra_menfi_tespit",
+     "doc_kind": "full",
+     "domain": "icra"
+    },
+    {
+     "doc_id": "syn-d-0021",
+     "grade": 0,
+     "trap": false,
+     "primary_issue": "ceza_dolandiricilik",
+     "doc_kind": "full",
+     "domain": "ceza"
+    },
+    {
+     "doc_id": "syn-d-0241",
+     "grade": 0,
+     "trap": false,
+     "primary_issue": "ceza_dolandiricilik",
+     "doc_kind": "full",
+     "domain": "ceza"
+    }
+   ],
+   "failed": false
+  },
+  {
+   "query_id": "syn-q-0074",
+   "group": "lexical_gap",
+   "text": "Borcum yüzünden evime ve emekli aylığıma el konulmak isteniyor, oturduğum başka yer yok. Bunu durdurabilir miyim?",
+   "query_type": "lay_paraphrase",
+   "relevant_issues": {
+    "icra_haczedilmezlik": 2
+   },
+   "trap_issues": [],
+   "ndcg10": 0.9216017310213247,
+   "first_rel_hybrid": 1,
+   "first_rel_bm25": 1,
+   "first_rel_dense": 2,
+   "n_rel_top10": 9,
+   "n_trap_top10": 0,
+   "wrong_issues_top10": [
+    [
+     "kira_ihtiyac",
+     1
+    ]
+   ],
+   "wrong_domain_top10": 1,
+   "top5": [
+    {
+     "doc_id": "syn-d-0242",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "icra_haczedilmezlik",
+     "doc_kind": "full",
+     "domain": "icra"
+    },
+    {
+     "doc_id": "syn-d-0103",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "icra_haczedilmezlik",
+     "doc_kind": "full",
+     "domain": "icra"
+    },
+    {
+     "doc_id": "syn-d-0159",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "icra_haczedilmezlik",
+     "doc_kind": "full",
+     "domain": "icra"
+    },
+    {
+     "doc_id": "syn-d-0111",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "icra_haczedilmezlik",
+     "doc_kind": "full",
+     "domain": "icra"
+    },
+    {
+     "doc_id": "syn-d-0068",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "icra_haczedilmezlik",
+     "doc_kind": "full",
+     "domain": "icra"
+    }
+   ],
+   "failed": false
+  },
+  {
+   "query_id": "syn-q-0078",
+   "group": "lexical_gap",
+   "text": "Dükkânıma gece biri girip çekmecedeki paraları alıp kaçtı. Yakalanan kişi parayı geri öderse cezası hafifler mi?",
+   "query_type": "lay_paraphrase",
+   "relevant_issues": {
+    "ceza_hirsizlik": 2
+   },
+   "trap_issues": [],
+   "ndcg10": 1.0,
+   "first_rel_hybrid": 1,
+   "first_rel_bm25": 1,
+   "first_rel_dense": 1,
+   "n_rel_top10": 10,
+   "n_trap_top10": 0,
+   "wrong_issues_top10": [],
+   "wrong_domain_top10": 0,
+   "top5": [
+    {
+     "doc_id": "syn-d-0147",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "ceza_hirsizlik",
+     "doc_kind": "full",
+     "domain": "ceza"
+    },
+    {
+     "doc_id": "syn-d-0228",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "ceza_hirsizlik",
+     "doc_kind": "full",
+     "domain": "ceza"
+    },
+    {
+     "doc_id": "syn-d-0072",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "ceza_hirsizlik",
+     "doc_kind": "full",
+     "domain": "ceza"
+    },
+    {
+     "doc_id": "syn-d-0102",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "ceza_hirsizlik",
+     "doc_kind": "full",
+     "domain": "ceza"
+    },
+    {
+     "doc_id": "syn-d-0154",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "ceza_hirsizlik",
+     "doc_kind": "full",
+     "domain": "ceza"
+    }
+   ],
+   "failed": false
+  },
+  {
+   "query_id": "syn-q-0082",
+   "group": "lexical_gap",
+   "text": "Biri arayıp bankadan aradığını söyledi, hesabım tehlikedeymiş, parayı başka hesaba atmamı istedi. Kandırıldım, bu kişi nasıl bir ceza alır?",
+   "query_type": "lay_paraphrase",
+   "relevant_issues": {
+    "ceza_dolandiricilik": 2
+   },
+   "trap_issues": [],
+   "ndcg10": 1.0,
+   "first_rel_hybrid": 1,
+   "first_rel_bm25": 1,
+   "first_rel_dense": 1,
+   "n_rel_top10": 10,
+   "n_trap_top10": 0,
+   "wrong_issues_top10": [],
+   "wrong_domain_top10": 0,
+   "top5": [
+    {
+     "doc_id": "syn-d-0325",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "ceza_dolandiricilik",
+     "doc_kind": "full",
+     "domain": "ceza"
+    },
+    {
+     "doc_id": "syn-d-0032",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "ceza_dolandiricilik",
+     "doc_kind": "full",
+     "domain": "ceza"
+    },
+    {
+     "doc_id": "syn-d-0021",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "ceza_dolandiricilik",
+     "doc_kind": "full",
+     "domain": "ceza"
+    },
+    {
+     "doc_id": "syn-d-0241",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "ceza_dolandiricilik",
+     "doc_kind": "full",
+     "domain": "ceza"
+    },
+    {
+     "doc_id": "syn-d-0185",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "ceza_dolandiricilik",
+     "doc_kind": "full",
+     "domain": "ceza"
+    }
+   ],
+   "failed": false
+  },
+  {
+   "query_id": "syn-q-0090",
+   "group": "lexical_gap",
+   "text": "Annem vefat etmeden önce her şeyini tek bir kardeşimize bıraktı, bize hiçbir şey kalmadı. Bir kısmını geri alabilir miyiz?",
+   "query_type": "lay_paraphrase",
+   "relevant_issues": {
+    "miras_tenkis": 2
+   },
+   "trap_issues": [],
+   "ndcg10": 0.0,
+   "first_rel_hybrid": 13,
+   "first_rel_bm25": 39,
+   "first_rel_dense": 6,
+   "n_rel_top10": 0,
+   "n_trap_top10": 0,
+   "wrong_issues_top10": [
+    [
+     "trafik_destek",
+     7
+    ],
+    [
+     "miras_red",
+     2
+    ],
+    [
+     "ceza_hirsizlik",
+     1
+    ]
+   ],
+   "wrong_domain_top10": 8,
+   "top5": [
+    {
+     "doc_id": "syn-d-0211",
+     "grade": 0,
+     "trap": false,
+     "primary_issue": "trafik_destek",
+     "doc_kind": "full",
+     "domain": "trafik"
+    },
+    {
+     "doc_id": "syn-d-0227",
+     "grade": 0,
+     "trap": false,
+     "primary_issue": "ceza_hirsizlik",
+     "doc_kind": "full",
+     "domain": "ceza"
+    },
+    {
+     "doc_id": "syn-d-0115",
+     "grade": 0,
+     "trap": false,
+     "primary_issue": "trafik_destek",
+     "doc_kind": "full",
+     "domain": "trafik"
+    },
+    {
+     "doc_id": "syn-d-0100",
+     "grade": 0,
+     "trap": false,
+     "primary_issue": "trafik_destek",
+     "doc_kind": "full",
+     "domain": "trafik"
+    },
+    {
+     "doc_id": "syn-d-0321",
+     "grade": 0,
+     "trap": false,
+     "primary_issue": "trafik_destek",
+     "doc_kind": "full",
+     "domain": "trafik"
+    }
+   ],
+   "failed": true
+  },
+  {
+   "query_id": "syn-q-0094",
+   "group": "lexical_gap",
+   "text": "Babam yaşarken evi damadına satmış gibi yaptı ama hiç para el değiştirmedi, amacı bizi mirastan mahrum bırakmaktı. Evi geri alabilir miyiz?",
+   "query_type": "lay_paraphrase",
+   "relevant_issues": {
+    "miras_muvazaa": 2
+   },
+   "trap_issues": [],
+   "ndcg10": 0.7222954974312066,
+   "first_rel_hybrid": 1,
+   "first_rel_bm25": 1,
+   "first_rel_dense": 1,
+   "n_rel_top10": 6,
+   "n_trap_top10": 0,
+   "wrong_issues_top10": [
+    [
+     "icra_haczedilmezlik",
+     3
+    ],
+    [
+     "miras_red",
+     1
+    ]
+   ],
+   "wrong_domain_top10": 3,
+   "top5": [
+    {
+     "doc_id": "syn-d-0024",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "miras_muvazaa",
+     "doc_kind": "full",
+     "domain": "miras"
+    },
+    {
+     "doc_id": "syn-d-0129",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "miras_muvazaa",
+     "doc_kind": "full",
+     "domain": "miras"
+    },
+    {
+     "doc_id": "syn-d-0078",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "miras_muvazaa",
+     "doc_kind": "full",
+     "domain": "miras"
+    },
+    {
+     "doc_id": "syn-d-0035",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "miras_muvazaa",
+     "doc_kind": "full",
+     "domain": "miras"
+    },
+    {
+     "doc_id": "syn-d-0246",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "miras_muvazaa",
+     "doc_kind": "full",
+     "domain": "miras"
+    }
+   ],
+   "failed": false
+  },
+  {
+   "query_id": "syn-q-0098",
+   "group": "lexical_gap",
+   "text": "Babam vefat etti, geriye sadece borçlar kaldı. Bankalar bizden para istiyor, bu yükü üstlenmemenin bir yolu var mı?",
+   "query_type": "lay_paraphrase",
+   "relevant_issues": {
+    "miras_red": 2
+   },
+   "trap_issues": [],
+   "ndcg10": 0.8006937664098819,
+   "first_rel_hybrid": 1,
+   "first_rel_bm25": 1,
+   "first_rel_dense": 1,
+   "n_rel_top10": 7,
+   "n_trap_top10": 0,
+   "wrong_issues_top10": [
+    [
+     "trafik_destek",
+     3
+    ]
+   ],
+   "wrong_domain_top10": 3,
+   "top5": [
+    {
+     "doc_id": "syn-d-0012",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "miras_red",
+     "doc_kind": "full",
+     "domain": "miras"
+    },
+    {
+     "doc_id": "syn-d-0209",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "miras_red",
+     "doc_kind": "full",
+     "domain": "miras"
+    },
+    {
+     "doc_id": "syn-d-0063",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "miras_red",
+     "doc_kind": "full",
+     "domain": "miras"
+    },
+    {
+     "doc_id": "syn-d-0188",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "miras_red",
+     "doc_kind": "full",
+     "domain": "miras"
+    },
+    {
+     "doc_id": "syn-d-0074",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "miras_red",
+     "doc_kind": "full",
+     "domain": "miras"
+    }
+   ],
+   "failed": false
+  },
+  {
+   "query_id": "syn-q-0099",
+   "group": "lexical_trap",
+   "text": "tahliye talebinin reddine dair karar, kiracı süresinde ödeme yaptığını ileri sürüyor",
+   "query_type": "concept",
+   "relevant_issues": {
+    "kira_temerrut": 2
+   },
+   "trap_issues": [
+    "ceza_tutukluluk"
+   ],
+   "ndcg10": 1.0,
+   "first_rel_hybrid": 1,
+   "first_rel_bm25": 1,
+   "first_rel_dense": 2,
+   "n_rel_top10": 10,
+   "n_trap_top10": 0,
+   "wrong_issues_top10": [],
+   "wrong_domain_top10": 0,
+   "top5": [
+    {
+     "doc_id": "syn-d-0244",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_temerrut",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0197",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_temerrut",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0052",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_temerrut",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0170",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_temerrut",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0283",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_temerrut",
+     "doc_kind": "full",
+     "domain": "kira"
+    }
+   ],
+   "failed": false
+  },
+  {
+   "query_id": "syn-q-0100",
+   "group": "lexical_trap",
+   "text": "kiralananın tahliyesi talebi reddedildi, süre ve ödeme itirazı",
+   "query_type": "concept",
+   "relevant_issues": {
+    "kira_temerrut": 2
+   },
+   "trap_issues": [
+    "ceza_tutukluluk"
+   ],
+   "ndcg10": 1.0,
+   "first_rel_hybrid": 1,
+   "first_rel_bm25": 1,
+   "first_rel_dense": 1,
+   "n_rel_top10": 10,
+   "n_trap_top10": 0,
+   "wrong_issues_top10": [],
+   "wrong_domain_top10": 0,
+   "top5": [
+    {
+     "doc_id": "syn-d-0296",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_temerrut",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0052",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_temerrut",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0283",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_temerrut",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0170",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_temerrut",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0197",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_temerrut",
+     "doc_kind": "full",
+     "domain": "kira"
+    }
+   ],
+   "failed": false
+  },
+  {
+   "query_id": "syn-q-0101",
+   "group": "lexical_trap",
+   "text": "ödeme yapılmadığı için tahliye talebi, mahkemenin tahliyeye karar vermemesi",
+   "query_type": "concept",
+   "relevant_issues": {
+    "kira_temerrut": 2
+   },
+   "trap_issues": [
+    "ceza_tutukluluk"
+   ],
+   "ndcg10": 0.8318477135310892,
+   "first_rel_hybrid": 1,
+   "first_rel_bm25": 1,
+   "first_rel_dense": 3,
+   "n_rel_top10": 8,
+   "n_trap_top10": 1,
+   "wrong_issues_top10": [
+    [
+     "ceza_tutukluluk",
+     1
+    ],
+    [
+     "kira_ihtiyac",
+     1
+    ]
+   ],
+   "wrong_domain_top10": 1,
+   "top5": [
+    {
+     "doc_id": "syn-d-0052",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_temerrut",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0283",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_temerrut",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0049",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_temerrut",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0064",
+     "grade": 0,
+     "trap": true,
+     "primary_issue": "ceza_tutukluluk",
+     "doc_kind": "full",
+     "domain": "ceza"
+    },
+    {
+     "doc_id": "syn-d-0296",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_temerrut",
+     "doc_kind": "full",
+     "domain": "kira"
+    }
+   ],
+   "failed": false
+  },
+  {
+   "query_id": "syn-q-0102",
+   "group": "lexical_trap",
+   "text": "tahliye talebinin reddi ve tahliye kararına itiraz",
+   "query_type": "concept",
+   "relevant_issues": {
+    "ceza_tutukluluk": 2
+   },
+   "trap_issues": [
+    "kira_temerrut"
+   ],
+   "ndcg10": 0.3718539573761156,
+   "first_rel_hybrid": 1,
+   "first_rel_bm25": 1,
+   "first_rel_dense": 1,
+   "n_rel_top10": 3,
+   "n_trap_top10": 5,
+   "wrong_issues_top10": [
+    [
+     "kira_temerrut",
+     5
+    ],
+    [
+     "kira_ihtiyac",
+     2
+    ]
+   ],
+   "wrong_domain_top10": 7,
+   "top5": [
+    {
+     "doc_id": "syn-d-0064",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "ceza_tutukluluk",
+     "doc_kind": "full",
+     "domain": "ceza"
+    },
+    {
+     "doc_id": "syn-d-0197",
+     "grade": 0,
+     "trap": true,
+     "primary_issue": "kira_temerrut",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0296",
+     "grade": 0,
+     "trap": true,
+     "primary_issue": "kira_temerrut",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0251",
+     "grade": 0,
+     "trap": true,
+     "primary_issue": "kira_temerrut",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0052",
+     "grade": 0,
+     "trap": true,
+     "primary_issue": "kira_temerrut",
+     "doc_kind": "full",
+     "domain": "kira"
+    }
+   ],
+   "failed": true
+  },
+  {
+   "query_id": "syn-q-0103",
+   "group": "lexical_trap",
+   "text": "tutukluluk sırasında tahliye talebinin reddine itiraz ve süre",
+   "query_type": "concept",
+   "relevant_issues": {
+    "ceza_tutukluluk": 2
+   },
+   "trap_issues": [
+    "kira_temerrut"
+   ],
+   "ndcg10": 0.8874582952544261,
+   "first_rel_hybrid": 1,
+   "first_rel_bm25": 1,
+   "first_rel_dense": 1,
+   "n_rel_top10": 9,
+   "n_trap_top10": 1,
+   "wrong_issues_top10": [
+    [
+     "kira_temerrut",
+     1
+    ]
+   ],
+   "wrong_domain_top10": 1,
+   "top5": [
+    {
+     "doc_id": "syn-d-0064",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "ceza_tutukluluk",
+     "doc_kind": "full",
+     "domain": "ceza"
+    },
+    {
+     "doc_id": "syn-d-0027",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "ceza_tutukluluk",
+     "doc_kind": "full",
+     "domain": "ceza"
+    },
+    {
+     "doc_id": "syn-d-0206",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "ceza_tutukluluk",
+     "doc_kind": "full",
+     "domain": "ceza"
+    },
+    {
+     "doc_id": "syn-d-0212",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "ceza_tutukluluk",
+     "doc_kind": "full",
+     "domain": "ceza"
+    },
+    {
+     "doc_id": "syn-d-0314",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "ceza_tutukluluk",
+     "doc_kind": "full",
+     "domain": "ceza"
+    }
+   ],
+   "failed": false
+  },
+  {
+   "query_id": "syn-q-0105",
+   "group": "lexical_trap",
+   "text": "tarafların kusur oranının belirlenmesi, tam kusurlu tarafın maddi ve manevi tazminat ödemesi, eşler arasında",
+   "query_type": "concept",
+   "relevant_issues": {
+    "aile_bosanma": 2
+   },
+   "trap_issues": [
+    "trafik_destek"
+   ],
+   "ndcg10": 0.634750995200649,
+   "first_rel_hybrid": 1,
+   "first_rel_bm25": 1,
+   "first_rel_dense": 1,
+   "n_rel_top10": 6,
+   "n_trap_top10": 4,
+   "wrong_issues_top10": [
+    [
+     "trafik_destek",
+     4
+    ]
+   ],
+   "wrong_domain_top10": 4,
+   "top5": [
+    {
+     "doc_id": "syn-d-0237",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "aile_bosanma",
+     "doc_kind": "full",
+     "domain": "aile"
+    },
+    {
+     "doc_id": "syn-d-0202",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "aile_bosanma",
+     "doc_kind": "full",
+     "domain": "aile"
+    },
+    {
+     "doc_id": "syn-d-0259",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "aile_bosanma",
+     "doc_kind": "full",
+     "domain": "aile"
+    },
+    {
+     "doc_id": "syn-d-0178",
+     "grade": 0,
+     "trap": true,
+     "primary_issue": "trafik_destek",
+     "doc_kind": "full",
+     "domain": "trafik"
+    },
+    {
+     "doc_id": "syn-d-0011",
+     "grade": 0,
+     "trap": true,
+     "primary_issue": "trafik_destek",
+     "doc_kind": "full",
+     "domain": "trafik"
+    }
+   ],
+   "failed": false
+  },
+  {
+   "query_id": "syn-q-0106",
+   "group": "lexical_trap",
+   "text": "ağır kusurlu tarafın ödeyeceği manevi tazminat miktarı, eşin kusuru",
+   "query_type": "concept",
+   "relevant_issues": {
+    "aile_bosanma": 2
+   },
+   "trap_issues": [
+    "trafik_destek"
+   ],
+   "ndcg10": 0.7155506487682609,
+   "first_rel_hybrid": 1,
+   "first_rel_bm25": 1,
+   "first_rel_dense": 1,
+   "n_rel_top10": 6,
+   "n_trap_top10": 0,
+   "wrong_issues_top10": [
+    [
+     "trafik_bedensel",
+     4
+    ]
+   ],
+   "wrong_domain_top10": 4,
+   "top5": [
+    {
+     "doc_id": "syn-d-0237",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "aile_bosanma",
+     "doc_kind": "full",
+     "domain": "aile"
+    },
+    {
+     "doc_id": "syn-d-0259",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "aile_bosanma",
+     "doc_kind": "full",
+     "domain": "aile"
+    },
+    {
+     "doc_id": "syn-d-0202",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "aile_bosanma",
+     "doc_kind": "full",
+     "domain": "aile"
+    },
+    {
+     "doc_id": "syn-d-0109",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "aile_bosanma",
+     "doc_kind": "full",
+     "domain": "aile"
+    },
+    {
+     "doc_id": "syn-d-0105",
+     "grade": 0,
+     "trap": false,
+     "primary_issue": "trafik_bedensel",
+     "doc_kind": "full",
+     "domain": "trafik"
+    }
+   ],
+   "failed": false
+  },
+  {
+   "query_id": "syn-q-0107",
+   "group": "lexical_trap",
+   "text": "kusur durumuna göre maddi ve manevi tazminat takdiri, evlilik",
+   "query_type": "concept",
+   "relevant_issues": {
+    "aile_bosanma": 2
+   },
+   "trap_issues": [
+    "trafik_destek"
+   ],
+   "ndcg10": 0.9053206285482487,
+   "first_rel_hybrid": 1,
+   "first_rel_bm25": 1,
+   "first_rel_dense": 1,
+   "n_rel_top10": 10,
+   "n_trap_top10": 0,
+   "wrong_issues_top10": [],
+   "wrong_domain_top10": 0,
+   "top5": [
+    {
+     "doc_id": "syn-d-0237",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "aile_bosanma",
+     "doc_kind": "full",
+     "domain": "aile"
+    },
+    {
+     "doc_id": "syn-d-0259",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "aile_bosanma",
+     "doc_kind": "full",
+     "domain": "aile"
+    },
+    {
+     "doc_id": "syn-d-0202",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "aile_bosanma",
+     "doc_kind": "full",
+     "domain": "aile"
+    },
+    {
+     "doc_id": "syn-d-0253",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "aile_bosanma",
+     "doc_kind": "full",
+     "domain": "aile"
+    },
+    {
+     "doc_id": "syn-d-0131",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "aile_bosanma",
+     "doc_kind": "full",
+     "domain": "aile"
+    }
+   ],
+   "failed": false
+  },
+  {
+   "query_id": "syn-q-0108",
+   "group": "lexical_trap",
+   "text": "kusur oranı belirlenirken tam kusurlu tarafın manevi tazminat sorumluluğu, kaza sonrası yaralanma",
+   "query_type": "concept",
+   "relevant_issues": {
+    "trafik_bedensel": 2
+   },
+   "trap_issues": [
+    "aile_bosanma"
+   ],
+   "ndcg10": 0.841492960259019,
+   "first_rel_hybrid": 1,
+   "first_rel_bm25": 1,
+   "first_rel_dense": 1,
+   "n_rel_top10": 8,
+   "n_trap_top10": 0,
+   "wrong_issues_top10": [
+    [
+     "trafik_destek",
+     2
+    ]
+   ],
+   "wrong_domain_top10": 0,
+   "top5": [
+    {
+     "doc_id": "syn-d-0261",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "trafik_bedensel",
+     "doc_kind": "full",
+     "domain": "trafik"
+    },
+    {
+     "doc_id": "syn-d-0224",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "trafik_bedensel",
+     "doc_kind": "full",
+     "domain": "trafik"
+    },
+    {
+     "doc_id": "syn-d-0165",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "trafik_bedensel",
+     "doc_kind": "full",
+     "domain": "trafik"
+    },
+    {
+     "doc_id": "syn-d-0208",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "trafik_bedensel",
+     "doc_kind": "full",
+     "domain": "trafik"
+    },
+    {
+     "doc_id": "syn-d-0189",
+     "grade": 0,
+     "trap": false,
+     "primary_issue": "trafik_destek",
+     "doc_kind": "full",
+     "domain": "trafik"
+    }
+   ],
+   "failed": false
+  },
+  {
+   "query_id": "syn-q-0111",
+   "group": "lexical_trap",
+   "text": "nafaka miktarı belirlenirken borçlunun maaşı ve geliri, nafaka alacağı",
+   "query_type": "concept",
+   "relevant_issues": {
+    "aile_nafaka": 2
+   },
+   "trap_issues": [
+    "icra_haczedilmezlik"
+   ],
+   "ndcg10": 0.1356854453911663,
+   "first_rel_hybrid": 8,
+   "first_rel_bm25": 9,
+   "first_rel_dense": 4,
+   "n_rel_top10": 2,
+   "n_trap_top10": 8,
+   "wrong_issues_top10": [
+    [
+     "icra_haczedilmezlik",
+     8
+    ]
+   ],
+   "wrong_domain_top10": 8,
+   "top5": [
+    {
+     "doc_id": "syn-d-0142",
+     "grade": 0,
+     "trap": true,
+     "primary_issue": "icra_haczedilmezlik",
+     "doc_kind": "full",
+     "domain": "icra"
+    },
+    {
+     "doc_id": "syn-d-0242",
+     "grade": 0,
+     "trap": true,
+     "primary_issue": "icra_haczedilmezlik",
+     "doc_kind": "full",
+     "domain": "icra"
+    },
+    {
+     "doc_id": "syn-d-0196",
+     "grade": 0,
+     "trap": true,
+     "primary_issue": "icra_haczedilmezlik",
+     "doc_kind": "full",
+     "domain": "icra"
+    },
+    {
+     "doc_id": "syn-d-0025",
+     "grade": 0,
+     "trap": true,
+     "primary_issue": "icra_haczedilmezlik",
+     "doc_kind": "full",
+     "domain": "icra"
+    },
+    {
+     "doc_id": "syn-d-0048",
+     "grade": 0,
+     "trap": true,
+     "primary_issue": "icra_haczedilmezlik",
+     "doc_kind": "full",
+     "domain": "icra"
+    }
+   ],
+   "failed": true
+  },
+  {
+   "query_id": "syn-q-0112",
+   "group": "lexical_trap",
+   "text": "nafaka alacağı ve borçlunun maaşının dörtte biri, geçim",
+   "query_type": "concept",
+   "relevant_issues": {
+    "aile_nafaka": 2
+   },
+   "trap_issues": [
+    "icra_haczedilmezlik"
+   ],
+   "ndcg10": 0.06362078819895171,
+   "first_rel_hybrid": 10,
+   "first_rel_bm25": 14,
+   "first_rel_dense": 8,
+   "n_rel_top10": 1,
+   "n_trap_top10": 8,
+   "wrong_issues_top10": [
+    [
+     "icra_haczedilmezlik",
+     9
+    ]
+   ],
+   "wrong_domain_top10": 9,
+   "top5": [
+    {
+     "doc_id": "syn-d-0142",
+     "grade": 0,
+     "trap": true,
+     "primary_issue": "icra_haczedilmezlik",
+     "doc_kind": "full",
+     "domain": "icra"
+    },
+    {
+     "doc_id": "syn-d-0196",
+     "grade": 0,
+     "trap": true,
+     "primary_issue": "icra_haczedilmezlik",
+     "doc_kind": "full",
+     "domain": "icra"
+    },
+    {
+     "doc_id": "syn-d-0242",
+     "grade": 0,
+     "trap": true,
+     "primary_issue": "icra_haczedilmezlik",
+     "doc_kind": "full",
+     "domain": "icra"
+    },
+    {
+     "doc_id": "syn-d-0159",
+     "grade": 0,
+     "trap": true,
+     "primary_issue": "icra_haczedilmezlik",
+     "doc_kind": "full",
+     "domain": "icra"
+    },
+    {
+     "doc_id": "syn-d-0048",
+     "grade": 0,
+     "trap": true,
+     "primary_issue": "icra_haczedilmezlik",
+     "doc_kind": "full",
+     "domain": "icra"
+    }
+   ],
+   "failed": true
+  },
+  {
+   "query_id": "syn-q-0113",
+   "group": "lexical_trap",
+   "text": "maaşına göre nafaka ödemesi, eski eşin geliri",
+   "query_type": "concept",
+   "relevant_issues": {
+    "aile_nafaka": 2
+   },
+   "trap_issues": [
+    "icra_haczedilmezlik"
+   ],
+   "ndcg10": 0.38898084950169814,
+   "first_rel_hybrid": 4,
+   "first_rel_bm25": 9,
+   "first_rel_dense": 2,
+   "n_rel_top10": 5,
+   "n_trap_top10": 5,
+   "wrong_issues_top10": [
+    [
+     "icra_haczedilmezlik",
+     5
+    ]
+   ],
+   "wrong_domain_top10": 5,
+   "top5": [
+    {
+     "doc_id": "syn-d-0196",
+     "grade": 0,
+     "trap": true,
+     "primary_issue": "icra_haczedilmezlik",
+     "doc_kind": "full",
+     "domain": "icra"
+    },
+    {
+     "doc_id": "syn-d-0142",
+     "grade": 0,
+     "trap": true,
+     "primary_issue": "icra_haczedilmezlik",
+     "doc_kind": "full",
+     "domain": "icra"
+    },
+    {
+     "doc_id": "syn-d-0111",
+     "grade": 0,
+     "trap": true,
+     "primary_issue": "icra_haczedilmezlik",
+     "doc_kind": "full",
+     "domain": "icra"
+    },
+    {
+     "doc_id": "syn-d-0073",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "aile_nafaka",
+     "doc_kind": "full",
+     "domain": "aile"
+    },
+    {
+     "doc_id": "syn-d-0267",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "aile_nafaka",
+     "doc_kind": "full",
+     "domain": "aile"
+    }
+   ],
+   "failed": true
+  },
+  {
+   "query_id": "syn-q-0115",
+   "group": "lexical_trap",
+   "text": "noter ihtarnamesi ile verilen süre içinde ödenmeyen alacaklar nedeniyle sözleşmenin feshi",
+   "query_type": "concept",
+   "relevant_issues": {
+    "is_kidem": 2
+   },
+   "trap_issues": [
+    "kira_temerrut"
+   ],
+   "ndcg10": 0.5841107802786252,
+   "first_rel_hybrid": 1,
+   "first_rel_bm25": 1,
+   "first_rel_dense": 3,
+   "n_rel_top10": 6,
+   "n_trap_top10": 4,
+   "wrong_issues_top10": [
+    [
+     "kira_temerrut",
+     4
+    ]
+   ],
+   "wrong_domain_top10": 4,
+   "top5": [
+    {
+     "doc_id": "syn-d-0041",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "is_kidem",
+     "doc_kind": "full",
+     "domain": "is"
+    },
+    {
+     "doc_id": "syn-d-0197",
+     "grade": 0,
+     "trap": true,
+     "primary_issue": "kira_temerrut",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0277",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "is_kidem",
+     "doc_kind": "full",
+     "domain": "is"
+    },
+    {
+     "doc_id": "syn-d-0204",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "is_kidem",
+     "doc_kind": "full",
+     "domain": "is"
+    },
+    {
+     "doc_id": "syn-d-0052",
+     "grade": 0,
+     "trap": true,
+     "primary_issue": "kira_temerrut",
+     "doc_kind": "full",
+     "domain": "kira"
+    }
+   ],
+   "failed": false
+  },
+  {
+   "query_id": "syn-q-0118",
+   "group": "lexical_gap",
+   "text": "Performansın düşük deyip beni kovdular ama hiçbir yazılı uyarı almamıştım, işime dönmek istiyorum.",
+   "query_type": "lay_paraphrase",
+   "relevant_issues": {
+    "is_iseiade": 2
+   },
+   "trap_issues": [],
+   "ndcg10": 1.0,
+   "first_rel_hybrid": 1,
+   "first_rel_bm25": 1,
+   "first_rel_dense": 1,
+   "n_rel_top10": 10,
+   "n_trap_top10": 0,
+   "wrong_issues_top10": [],
+   "wrong_domain_top10": 0,
+   "top5": [
+    {
+     "doc_id": "syn-d-0308",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "is_iseiade",
+     "doc_kind": "full",
+     "domain": "is"
+    },
+    {
+     "doc_id": "syn-d-0303",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "is_iseiade",
+     "doc_kind": "full",
+     "domain": "is"
+    },
+    {
+     "doc_id": "syn-d-0004",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "is_iseiade",
+     "doc_kind": "full",
+     "domain": "is"
+    },
+    {
+     "doc_id": "syn-d-0324",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "is_iseiade",
+     "doc_kind": "full",
+     "domain": "is"
+    },
+    {
+     "doc_id": "syn-d-0331",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "is_iseiade",
+     "doc_kind": "full",
+     "domain": "is"
+    }
+   ],
+   "failed": false
+  },
+  {
+   "query_id": "syn-q-0119",
+   "group": "lexical_gap",
+   "text": "Vardiyalarım hep uzadı, bayramlarda da çalıştım ama maaş pusulamda bunların hiçbiri yazmıyor.",
+   "query_type": "lay_paraphrase",
+   "relevant_issues": {
+    "is_fazlamesai": 2
+   },
+   "trap_issues": [],
+   "ndcg10": 0.9575861412006988,
+   "first_rel_hybrid": 1,
+   "first_rel_bm25": 1,
+   "first_rel_dense": 1,
+   "n_rel_top10": 10,
+   "n_trap_top10": 0,
+   "wrong_issues_top10": [],
+   "wrong_domain_top10": 0,
+   "top5": [
+    {
+     "doc_id": "syn-d-0146",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "is_fazlamesai",
+     "doc_kind": "full",
+     "domain": "is"
+    },
+    {
+     "doc_id": "syn-d-0070",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "is_fazlamesai",
+     "doc_kind": "full",
+     "domain": "is"
+    },
+    {
+     "doc_id": "syn-d-0323",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "is_fazlamesai",
+     "doc_kind": "full",
+     "domain": "is"
+    },
+    {
+     "doc_id": "syn-d-0315",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "is_fazlamesai",
+     "doc_kind": "full",
+     "domain": "is"
+    },
+    {
+     "doc_id": "syn-d-0220",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "is_fazlamesai",
+     "doc_kind": "full",
+     "domain": "is"
+    }
+   ],
+   "failed": false
+  },
+  {
+   "query_id": "syn-q-0122",
+   "group": "lexical_gap",
+   "text": "Oturduğum dairenin aylık bedeli yıllardır çok düşük kaldı diye ev sahibi mahkemeye gitti, yeni bedeli hâkim mi belirleyecek?",
+   "query_type": "lay_paraphrase",
+   "relevant_issues": {
+    "kira_tespit": 2
+   },
+   "trap_issues": [],
+   "ndcg10": 0.6968404678259545,
+   "first_rel_hybrid": 1,
+   "first_rel_bm25": 1,
+   "first_rel_dense": 1,
+   "n_rel_top10": 6,
+   "n_trap_top10": 0,
+   "wrong_issues_top10": [
+    [
+     "icra_haczedilmezlik",
+     4
+    ]
+   ],
+   "wrong_domain_top10": 4,
+   "top5": [
+    {
+     "doc_id": "syn-d-0236",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_tespit",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0112",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_tespit",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0276",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_tespit",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0029",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_tespit",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0068",
+     "grade": 0,
+     "trap": false,
+     "primary_issue": "icra_haczedilmezlik",
+     "doc_kind": "full",
+     "domain": "icra"
+    }
+   ],
+   "failed": false
+  },
+  {
+   "query_id": "syn-q-0123",
+   "group": "lexical_gap",
+   "text": "Eşim yıllardır beni aşağılıyor ve evi terk etti; evliliğimizi bitirmek ve uğradığım zarar için para istemek istiyorum.",
+   "query_type": "lay_paraphrase",
+   "relevant_issues": {
+    "aile_bosanma": 2
+   },
+   "trap_issues": [],
+   "ndcg10": 0.933745776545611,
+   "first_rel_hybrid": 1,
+   "first_rel_bm25": 1,
+   "first_rel_dense": 1,
+   "n_rel_top10": 9,
+   "n_trap_top10": 0,
+   "wrong_issues_top10": [
+    [
+     "icra_haczedilmezlik",
+     1
+    ]
+   ],
+   "wrong_domain_top10": 1,
+   "top5": [
+    {
+     "doc_id": "syn-d-0037",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "aile_bosanma",
+     "doc_kind": "full",
+     "domain": "aile"
+    },
+    {
+     "doc_id": "syn-d-0259",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "aile_bosanma",
+     "doc_kind": "full",
+     "domain": "aile"
+    },
+    {
+     "doc_id": "syn-d-0253",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "aile_bosanma",
+     "doc_kind": "full",
+     "domain": "aile"
+    },
+    {
+     "doc_id": "syn-d-0109",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "aile_bosanma",
+     "doc_kind": "full",
+     "domain": "aile"
+    },
+    {
+     "doc_id": "syn-d-0214",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "aile_bosanma",
+     "doc_kind": "full",
+     "domain": "aile"
+    }
+   ],
+   "failed": false
+  },
+  {
+   "query_id": "syn-q-0124",
+   "group": "lexical_gap",
+   "text": "Mahkemenin bana bağladığı aylık para artık geçinmeye yetmiyor, miktarı artırtabilir miyim?",
+   "query_type": "lay_paraphrase",
+   "relevant_issues": {
+    "aile_nafaka": 2
+   },
+   "trap_issues": [],
+   "ndcg10": 0.4381081808305046,
+   "first_rel_hybrid": 1,
+   "first_rel_bm25": 11,
+   "first_rel_dense": 8,
+   "n_rel_top10": 4,
+   "n_trap_top10": 0,
+   "wrong_issues_top10": [
+    [
+     "ceza_dolandiricilik",
+     3
+    ],
+    [
+     "trafik_destek",
+     2
+    ],
+    [
+     "kira_tespit",
+     1
+    ]
+   ],
+   "wrong_domain_top10": 6,
+   "top5": [
+    {
+     "doc_id": "syn-d-0304",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "aile_nafaka",
+     "doc_kind": "full",
+     "domain": "aile"
+    },
+    {
+     "doc_id": "syn-d-0325",
+     "grade": 0,
+     "trap": false,
+     "primary_issue": "ceza_dolandiricilik",
+     "doc_kind": "full",
+     "domain": "ceza"
+    },
+    {
+     "doc_id": "syn-d-0086",
+     "grade": 0,
+     "trap": false,
+     "primary_issue": "ceza_dolandiricilik",
+     "doc_kind": "full",
+     "domain": "ceza"
+    },
+    {
+     "doc_id": "syn-d-0249",
+     "grade": 0,
+     "trap": false,
+     "primary_issue": "kira_tespit",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0021",
+     "grade": 0,
+     "trap": false,
+     "primary_issue": "ceza_dolandiricilik",
+     "doc_kind": "full",
+     "domain": "ceza"
+    }
+   ],
+   "failed": true
+  },
+  {
+   "query_id": "syn-q-0125",
+   "group": "lexical_gap",
+   "text": "Kızım annesinin yanında kalıyor ama annesinin yeni eşi ona kötü davranıyor, kızımı yanıma almak için ne yapmalıyım?",
+   "query_type": "lay_paraphrase",
+   "relevant_issues": {
+    "aile_velayet": 2
+   },
+   "trap_issues": [],
+   "ndcg10": 0.9432379215722527,
+   "first_rel_hybrid": 1,
+   "first_rel_bm25": 1,
+   "first_rel_dense": 1,
+   "n_rel_top10": 10,
+   "n_trap_top10": 0,
+   "wrong_issues_top10": [],
+   "wrong_domain_top10": 0,
+   "top5": [
+    {
+     "doc_id": "syn-d-0284",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "aile_velayet",
+     "doc_kind": "full",
+     "domain": "aile"
+    },
+    {
+     "doc_id": "syn-d-0207",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "aile_velayet",
+     "doc_kind": "full",
+     "domain": "aile"
+    },
+    {
+     "doc_id": "syn-d-0275",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "aile_velayet",
+     "doc_kind": "full",
+     "domain": "aile"
+    },
+    {
+     "doc_id": "syn-d-0329",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "aile_velayet",
+     "doc_kind": "full",
+     "domain": "aile"
+    },
+    {
+     "doc_id": "syn-d-0259",
+     "grade": 1,
+     "trap": false,
+     "primary_issue": "aile_bosanma",
+     "doc_kind": "full",
+     "domain": "aile"
+    }
+   ],
+   "failed": false
+  },
+  {
+   "query_id": "syn-q-0126",
+   "group": "lexical_gap",
+   "text": "Eşim trafikte bir kamyonun çarpmasıyla hayatını kaybetti, evin geçimini o sağlıyordu; ben ve çocuklar ne talep edebiliriz?",
+   "query_type": "lay_paraphrase",
+   "relevant_issues": {
+    "trafik_destek": 2
+   },
+   "trap_issues": [],
+   "ndcg10": 1.0,
+   "first_rel_hybrid": 1,
+   "first_rel_bm25": 1,
+   "first_rel_dense": 1,
+   "n_rel_top10": 10,
+   "n_trap_top10": 0,
+   "wrong_issues_top10": [],
+   "wrong_domain_top10": 0,
+   "top5": [
+    {
+     "doc_id": "syn-d-0211",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "trafik_destek",
+     "doc_kind": "full",
+     "domain": "trafik"
+    },
+    {
+     "doc_id": "syn-d-0336",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "trafik_destek",
+     "doc_kind": "full",
+     "domain": "trafik"
+    },
+    {
+     "doc_id": "syn-d-0189",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "trafik_destek",
+     "doc_kind": "full",
+     "domain": "trafik"
+    },
+    {
+     "doc_id": "syn-d-0126",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "trafik_destek",
+     "doc_kind": "full",
+     "domain": "trafik"
+    },
+    {
+     "doc_id": "syn-d-0009",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "trafik_destek",
+     "doc_kind": "full",
+     "domain": "trafik"
+    }
+   ],
+   "failed": false
+  },
+  {
+   "query_id": "syn-q-0128",
+   "group": "lexical_gap",
+   "text": "Kırmızıda geçen biri arabama vurdu, araç servisteyken iki hafta kiralık araba kullandım, bu masrafı kime ödetirim?",
+   "query_type": "lay_paraphrase",
+   "relevant_issues": {
+    "trafik_arac": 2
+   },
+   "trap_issues": [],
+   "ndcg10": 0.2812601501593061,
+   "first_rel_hybrid": 1,
+   "first_rel_bm25": 11,
+   "first_rel_dense": 1,
+   "n_rel_top10": 5,
+   "n_trap_top10": 0,
+   "wrong_issues_top10": [
+    [
+     "kira_temerrut",
+     4
+    ],
+    [
+     "tuketici_kredi",
+     1
+    ]
+   ],
+   "wrong_domain_top10": 5,
+   "top5": [
+    {
+     "doc_id": "syn-d-0117",
+     "grade": 1,
+     "trap": false,
+     "primary_issue": "trafik_bedensel",
+     "doc_kind": "full",
+     "domain": "trafik"
+    },
+    {
+     "doc_id": "syn-d-0244",
+     "grade": 0,
+     "trap": false,
+     "primary_issue": "kira_temerrut",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0208",
+     "grade": 1,
+     "trap": false,
+     "primary_issue": "trafik_bedensel",
+     "doc_kind": "full",
+     "domain": "trafik"
+    },
+    {
+     "doc_id": "syn-d-0224",
+     "grade": 1,
+     "trap": false,
+     "primary_issue": "trafik_bedensel",
+     "doc_kind": "full",
+     "domain": "trafik"
+    },
+    {
+     "doc_id": "syn-d-0197",
+     "grade": 0,
+     "trap": false,
+     "primary_issue": "kira_temerrut",
+     "doc_kind": "full",
+     "domain": "kira"
+    }
+   ],
+   "failed": true
+  },
+  {
+   "query_id": "syn-q-0129",
+   "group": "lexical_gap",
+   "text": "Yeni aldığım telefonun ekranı kendi kendine kararıyor, mağaza değiştirmek yerine sadece tamir teklif ediyor.",
+   "query_type": "lay_paraphrase",
+   "relevant_issues": {
+    "tuketici_ayipli": 2
+   },
+   "trap_issues": [],
+   "ndcg10": 0.3948600843628045,
+   "first_rel_hybrid": 3,
+   "first_rel_bm25": 7,
+   "first_rel_dense": 2,
+   "n_rel_top10": 5,
+   "n_trap_top10": 0,
+   "wrong_issues_top10": [
+    [
+     "tuketici_cayma",
+     3
+    ],
+    [
+     "ceza_dolandiricilik",
+     2
+    ]
+   ],
+   "wrong_domain_top10": 2,
+   "top5": [
+    {
+     "doc_id": "syn-d-0254",
+     "grade": 0,
+     "trap": false,
+     "primary_issue": "tuketici_cayma",
+     "doc_kind": "full",
+     "domain": "tuketici"
+    },
+    {
+     "doc_id": "syn-d-0046",
+     "grade": 0,
+     "trap": false,
+     "primary_issue": "tuketici_cayma",
+     "doc_kind": "full",
+     "domain": "tuketici"
+    },
+    {
+     "doc_id": "syn-d-0169",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "tuketici_ayipli",
+     "doc_kind": "full",
+     "domain": "tuketici"
+    },
+    {
+     "doc_id": "syn-d-0258",
+     "grade": 0,
+     "trap": false,
+     "primary_issue": "tuketici_cayma",
+     "doc_kind": "full",
+     "domain": "tuketici"
+    },
+    {
+     "doc_id": "syn-d-0086",
+     "grade": 0,
+     "trap": false,
+     "primary_issue": "ceza_dolandiricilik",
+     "doc_kind": "full",
+     "domain": "ceza"
+    }
+   ],
+   "failed": true
+  },
+  {
+   "query_id": "syn-q-0130",
+   "group": "lexical_gap",
+   "text": "Konut almak için borçlandığımda evrak işlemleri ve değerleme adı altında benden yüklü bir ücret aldılar, bu yasal mı?",
+   "query_type": "lay_paraphrase",
+   "relevant_issues": {
+    "tuketici_kredi": 2
+   },
+   "trap_issues": [],
+   "ndcg10": 0.8512360941594272,
+   "first_rel_hybrid": 1,
+   "first_rel_bm25": 1,
+   "first_rel_dense": 3,
+   "n_rel_top10": 8,
+   "n_trap_top10": 0,
+   "wrong_issues_top10": [
+    [
+     "kira_temerrut",
+     1
+    ],
+    [
+     "ceza_dolandiricilik",
+     1
+    ]
+   ],
+   "wrong_domain_top10": 2,
+   "top5": [
+    {
+     "doc_id": "syn-d-0235",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "tuketici_kredi",
+     "doc_kind": "full",
+     "domain": "tuketici"
+    },
+    {
+     "doc_id": "syn-d-0264",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "tuketici_kredi",
+     "doc_kind": "full",
+     "domain": "tuketici"
+    },
+    {
+     "doc_id": "syn-d-0222",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "tuketici_kredi",
+     "doc_kind": "full",
+     "domain": "tuketici"
+    },
+    {
+     "doc_id": "syn-d-0306",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "tuketici_kredi",
+     "doc_kind": "full",
+     "domain": "tuketici"
+    },
+    {
+     "doc_id": "syn-d-0317",
+     "grade": 0,
+     "trap": false,
+     "primary_issue": "kira_temerrut",
+     "doc_kind": "full",
+     "domain": "kira"
+    }
+   ],
+   "failed": false
+  },
+  {
+   "query_id": "syn-q-0131",
+   "group": "lexical_gap",
+   "text": "İnternetten aldığım ayakkabıyı denedim, olmadı; beş gün sonra geri yollamak istedim ama satıcı parayı vermiyor.",
+   "query_type": "lay_paraphrase",
+   "relevant_issues": {
+    "tuketici_cayma": 2
+   },
+   "trap_issues": [],
+   "ndcg10": 1.0,
+   "first_rel_hybrid": 1,
+   "first_rel_bm25": 1,
+   "first_rel_dense": 1,
+   "n_rel_top10": 10,
+   "n_trap_top10": 0,
+   "wrong_issues_top10": [],
+   "wrong_domain_top10": 0,
+   "top5": [
+    {
+     "doc_id": "syn-d-0163",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "tuketici_cayma",
+     "doc_kind": "full",
+     "domain": "tuketici"
+    },
+    {
+     "doc_id": "syn-d-0156",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "tuketici_cayma",
+     "doc_kind": "full",
+     "domain": "tuketici"
+    },
+    {
+     "doc_id": "syn-d-0193",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "tuketici_cayma",
+     "doc_kind": "full",
+     "domain": "tuketici"
+    },
+    {
+     "doc_id": "syn-d-0091",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "tuketici_cayma",
+     "doc_kind": "full",
+     "domain": "tuketici"
+    },
+    {
+     "doc_id": "syn-d-0055",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "tuketici_cayma",
+     "doc_kind": "full",
+     "domain": "tuketici"
+    }
+   ],
+   "failed": false
+  },
+  {
+   "query_id": "syn-q-0132",
+   "group": "lexical_gap",
+   "text": "Mal sattığım firma faturayı ödemedi, hakkında başlattığım işlemi de 'borcum yok' diyerek durdurdu; ne yapmalıyım?",
+   "query_type": "lay_paraphrase",
+   "relevant_issues": {
+    "icra_itirazin_iptali": 2
+   },
+   "trap_issues": [],
+   "ndcg10": 1.0,
+   "first_rel_hybrid": 1,
+   "first_rel_bm25": 1,
+   "first_rel_dense": 1,
+   "n_rel_top10": 10,
+   "n_trap_top10": 0,
+   "wrong_issues_top10": [],
+   "wrong_domain_top10": 0,
+   "top5": [
+    {
+     "doc_id": "syn-d-0198",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "icra_itirazin_iptali",
+     "doc_kind": "full",
+     "domain": "icra"
+    },
+    {
+     "doc_id": "syn-d-0281",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "icra_itirazin_iptali",
+     "doc_kind": "full",
+     "domain": "icra"
+    },
+    {
+     "doc_id": "syn-d-0120",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "icra_itirazin_iptali",
+     "doc_kind": "full",
+     "domain": "icra"
+    },
+    {
+     "doc_id": "syn-d-0219",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "icra_itirazin_iptali",
+     "doc_kind": "full",
+     "domain": "icra"
+    },
+    {
+     "doc_id": "syn-d-0108",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "icra_itirazin_iptali",
+     "doc_kind": "full",
+     "domain": "icra"
+    }
+   ],
+   "failed": false
+  },
+  {
+   "query_id": "syn-q-0133",
+   "group": "lexical_gap",
+   "text": "Hiç tanımadığım biri benden alacaklı olduğunu söyleyip hesabıma el koymaya çalışıyor, ona hiçbir borcum yok.",
+   "query_type": "lay_paraphrase",
+   "relevant_issues": {
+    "icra_menfi_tespit": 2
+   },
+   "trap_issues": [],
+   "ndcg10": 0.15457433957839825,
+   "first_rel_hybrid": 5,
+   "first_rel_bm25": 28,
+   "first_rel_dense": 8,
+   "n_rel_top10": 2,
+   "n_trap_top10": 0,
+   "wrong_issues_top10": [
+    [
+     "ceza_dolandiricilik",
+     5
+    ],
+    [
+     "miras_red",
+     2
+    ],
+    [
+     "is_kidem",
+     1
+    ]
+   ],
+   "wrong_domain_top10": 8,
+   "top5": [
+    {
+     "doc_id": "syn-d-0185",
+     "grade": 0,
+     "trap": false,
+     "primary_issue": "ceza_dolandiricilik",
+     "doc_kind": "full",
+     "domain": "ceza"
+    },
+    {
+     "doc_id": "syn-d-0277",
+     "grade": 0,
+     "trap": false,
+     "primary_issue": "is_kidem",
+     "doc_kind": "full",
+     "domain": "is"
+    },
+    {
+     "doc_id": "syn-d-0086",
+     "grade": 0,
+     "trap": false,
+     "primary_issue": "ceza_dolandiricilik",
+     "doc_kind": "full",
+     "domain": "ceza"
+    },
+    {
+     "doc_id": "syn-d-0294",
+     "grade": 0,
+     "trap": false,
+     "primary_issue": "ceza_dolandiricilik",
+     "doc_kind": "full",
+     "domain": "ceza"
+    },
+    {
+     "doc_id": "syn-d-0114",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "icra_menfi_tespit",
+     "doc_kind": "full",
+     "domain": "icra"
+    }
+   ],
+   "failed": true
+  },
+  {
+   "query_id": "syn-q-0134",
+   "group": "lexical_gap",
+   "text": "Alacaklı firma emekli aylığımın tamamına el koydu, geçinemiyorum, bu mümkün mü?",
+   "query_type": "lay_paraphrase",
+   "relevant_issues": {
+    "icra_haczedilmezlik": 2
+   },
+   "trap_issues": [],
+   "ndcg10": 1.0,
+   "first_rel_hybrid": 1,
+   "first_rel_bm25": 1,
+   "first_rel_dense": 1,
+   "n_rel_top10": 10,
+   "n_trap_top10": 0,
+   "wrong_issues_top10": [],
+   "wrong_domain_top10": 0,
+   "top5": [
+    {
+     "doc_id": "syn-d-0159",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "icra_haczedilmezlik",
+     "doc_kind": "full",
+     "domain": "icra"
+    },
+    {
+     "doc_id": "syn-d-0068",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "icra_haczedilmezlik",
+     "doc_kind": "full",
+     "domain": "icra"
+    },
+    {
+     "doc_id": "syn-d-0010",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "icra_haczedilmezlik",
+     "doc_kind": "full",
+     "domain": "icra"
+    },
+    {
+     "doc_id": "syn-d-0081",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "icra_haczedilmezlik",
+     "doc_kind": "full",
+     "domain": "icra"
+    },
+    {
+     "doc_id": "syn-d-0310",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "icra_haczedilmezlik",
+     "doc_kind": "full",
+     "domain": "icra"
+    }
+   ],
+   "failed": false
+  },
+  {
+   "query_id": "syn-q-0135",
+   "group": "lexical_gap",
+   "text": "Apartmanın girişinden bisikletimi biri alıp götürmüş, kameradan kim olduğu belli; nasıl bir ceza alır?",
+   "query_type": "lay_paraphrase",
+   "relevant_issues": {
+    "ceza_hirsizlik": 2
+   },
+   "trap_issues": [],
+   "ndcg10": 0.9363792118010482,
+   "first_rel_hybrid": 1,
+   "first_rel_bm25": 1,
+   "first_rel_dense": 1,
+   "n_rel_top10": 9,
+   "n_trap_top10": 0,
+   "wrong_issues_top10": [
+    [
+     "ceza_dolandiricilik",
+     1
+    ]
+   ],
+   "wrong_domain_top10": 0,
+   "top5": [
+    {
+     "doc_id": "syn-d-0104",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "ceza_hirsizlik",
+     "doc_kind": "full",
+     "domain": "ceza"
+    },
+    {
+     "doc_id": "syn-d-0144",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "ceza_hirsizlik",
+     "doc_kind": "full",
+     "domain": "ceza"
+    },
+    {
+     "doc_id": "syn-d-0227",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "ceza_hirsizlik",
+     "doc_kind": "full",
+     "domain": "ceza"
+    },
+    {
+     "doc_id": "syn-d-0154",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "ceza_hirsizlik",
+     "doc_kind": "full",
+     "domain": "ceza"
+    },
+    {
+     "doc_id": "syn-d-0072",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "ceza_hirsizlik",
+     "doc_kind": "full",
+     "domain": "ceza"
+    }
+   ],
+   "failed": false
+  },
+  {
+   "query_id": "syn-q-0136",
+   "group": "lexical_gap",
+   "text": "İnternetteki ilana kapora gönderdim, araba hiç gelmedi, satıcıya da ulaşamıyorum.",
+   "query_type": "lay_paraphrase",
+   "relevant_issues": {
+    "ceza_dolandiricilik": 2
+   },
+   "trap_issues": [],
+   "ndcg10": 0.7967610662472991,
+   "first_rel_hybrid": 1,
+   "first_rel_bm25": 1,
+   "first_rel_dense": 1,
+   "n_rel_top10": 7,
+   "n_trap_top10": 0,
+   "wrong_issues_top10": [
+    [
+     "tuketici_cayma",
+     3
+    ]
+   ],
+   "wrong_domain_top10": 3,
+   "top5": [
+    {
+     "doc_id": "syn-d-0213",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "ceza_dolandiricilik",
+     "doc_kind": "full",
+     "domain": "ceza"
+    },
+    {
+     "doc_id": "syn-d-0086",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "ceza_dolandiricilik",
+     "doc_kind": "full",
+     "domain": "ceza"
+    },
+    {
+     "doc_id": "syn-d-0241",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "ceza_dolandiricilik",
+     "doc_kind": "full",
+     "domain": "ceza"
+    },
+    {
+     "doc_id": "syn-d-0302",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "ceza_dolandiricilik",
+     "doc_kind": "full",
+     "domain": "ceza"
+    },
+    {
+     "doc_id": "syn-d-0294",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "ceza_dolandiricilik",
+     "doc_kind": "full",
+     "domain": "ceza"
+    }
+   ],
+   "failed": false
+  },
+  {
+   "query_id": "syn-q-0140",
+   "group": "lexical_gap",
+   "text": "Annem öldü, arkasında evden fazla borç bıraktı; bu borçlardan kurtulmak için kaç ay içinde başvurmalıyım?",
+   "query_type": "lay_paraphrase",
+   "relevant_issues": {
+    "miras_red": 2
+   },
+   "trap_issues": [],
+   "ndcg10": 0.0,
+   "first_rel_hybrid": 13,
+   "first_rel_bm25": 48,
+   "first_rel_dense": 3,
+   "n_rel_top10": 0,
+   "n_trap_top10": 0,
+   "wrong_issues_top10": [
+    [
+     "icra_haczedilmezlik",
+     7
+    ],
+    [
+     "kira_temerrut",
+     3
+    ]
+   ],
+   "wrong_domain_top10": 10,
+   "top5": [
+    {
+     "doc_id": "syn-d-0317",
+     "grade": 0,
+     "trap": false,
+     "primary_issue": "kira_temerrut",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0081",
+     "grade": 0,
+     "trap": false,
+     "primary_issue": "icra_haczedilmezlik",
+     "doc_kind": "full",
+     "domain": "icra"
+    },
+    {
+     "doc_id": "syn-d-0196",
+     "grade": 0,
+     "trap": false,
+     "primary_issue": "icra_haczedilmezlik",
+     "doc_kind": "full",
+     "domain": "icra"
+    },
+    {
+     "doc_id": "syn-d-0197",
+     "grade": 0,
+     "trap": false,
+     "primary_issue": "kira_temerrut",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0159",
+     "grade": 0,
+     "trap": false,
+     "primary_issue": "icra_haczedilmezlik",
+     "doc_kind": "full",
+     "domain": "icra"
+    }
+   ],
+   "failed": true
+  },
+  {
+   "query_id": "syn-q-0141",
+   "group": "lexical_trap",
+   "text": "tahliye talebi reddedilen kiraya verenin itirazı, ödenmeyen bedel",
+   "query_type": "concept",
+   "relevant_issues": {
+    "kira_temerrut": 2
+   },
+   "trap_issues": [
+    "ceza_tutukluluk"
+   ],
+   "ndcg10": 1.0,
+   "first_rel_hybrid": 1,
+   "first_rel_bm25": 1,
+   "first_rel_dense": 1,
+   "n_rel_top10": 10,
+   "n_trap_top10": 0,
+   "wrong_issues_top10": [],
+   "wrong_domain_top10": 0,
+   "top5": [
+    {
+     "doc_id": "syn-d-0283",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_temerrut",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0197",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_temerrut",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0122",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_temerrut",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0244",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_temerrut",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0052",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_temerrut",
+     "doc_kind": "full",
+     "domain": "kira"
+    }
+   ],
+   "failed": false
+  },
+  {
+   "query_id": "syn-q-0142",
+   "group": "lexical_trap",
+   "text": "tahliye talebinin reddine dair karar ve itiraz, cezaevi",
+   "query_type": "concept",
+   "relevant_issues": {
+    "ceza_tutukluluk": 2
+   },
+   "trap_issues": [
+    "kira_temerrut"
+   ],
+   "ndcg10": 0.7484282537574317,
+   "first_rel_hybrid": 1,
+   "first_rel_bm25": 1,
+   "first_rel_dense": 1,
+   "n_rel_top10": 7,
+   "n_trap_top10": 2,
+   "wrong_issues_top10": [
+    [
+     "kira_temerrut",
+     2
+    ],
+    [
+     "kira_ihtiyac",
+     1
+    ]
+   ],
+   "wrong_domain_top10": 3,
+   "top5": [
+    {
+     "doc_id": "syn-d-0064",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "ceza_tutukluluk",
+     "doc_kind": "full",
+     "domain": "ceza"
+    },
+    {
+     "doc_id": "syn-d-0027",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "ceza_tutukluluk",
+     "doc_kind": "full",
+     "domain": "ceza"
+    },
+    {
+     "doc_id": "syn-d-0314",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "ceza_tutukluluk",
+     "doc_kind": "full",
+     "domain": "ceza"
+    },
+    {
+     "doc_id": "syn-d-0293",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "ceza_tutukluluk",
+     "doc_kind": "full",
+     "domain": "ceza"
+    },
+    {
+     "doc_id": "syn-d-0212",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "ceza_tutukluluk",
+     "doc_kind": "full",
+     "domain": "ceza"
+    }
+   ],
+   "failed": false
+  },
+  {
+   "query_id": "syn-q-0143",
+   "group": "lexical_trap",
+   "text": "manevi tazminat ve kusur oranı, şiddet gören eş",
+   "query_type": "concept",
+   "relevant_issues": {
+    "aile_bosanma": 2
+   },
+   "trap_issues": [
+    "trafik_destek"
+   ],
+   "ndcg10": 0.9069212362975007,
+   "first_rel_hybrid": 1,
+   "first_rel_bm25": 1,
+   "first_rel_dense": 1,
+   "n_rel_top10": 10,
+   "n_trap_top10": 0,
+   "wrong_issues_top10": [],
+   "wrong_domain_top10": 0,
+   "top5": [
+    {
+     "doc_id": "syn-d-0237",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "aile_bosanma",
+     "doc_kind": "full",
+     "domain": "aile"
+    },
+    {
+     "doc_id": "syn-d-0259",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "aile_bosanma",
+     "doc_kind": "full",
+     "domain": "aile"
+    },
+    {
+     "doc_id": "syn-d-0037",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "aile_bosanma",
+     "doc_kind": "full",
+     "domain": "aile"
+    },
+    {
+     "doc_id": "syn-d-0232",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "aile_bosanma",
+     "doc_kind": "full",
+     "domain": "aile"
+    },
+    {
+     "doc_id": "syn-d-0214",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "aile_bosanma",
+     "doc_kind": "full",
+     "domain": "aile"
+    }
+   ],
+   "failed": false
+  },
+  {
+   "query_id": "syn-q-0145",
+   "group": "lexical_trap",
+   "text": "nafaka miktarı ve maaşın paylaştırılması, boşanma sonrası",
+   "query_type": "concept",
+   "relevant_issues": {
+    "aile_nafaka": 2
+   },
+   "trap_issues": [
+    "icra_haczedilmezlik"
+   ],
+   "ndcg10": 0.45214726077529543,
+   "first_rel_hybrid": 2,
+   "first_rel_bm25": 9,
+   "first_rel_dense": 1,
+   "n_rel_top10": 5,
+   "n_trap_top10": 5,
+   "wrong_issues_top10": [
+    [
+     "icra_haczedilmezlik",
+     5
+    ]
+   ],
+   "wrong_domain_top10": 5,
+   "top5": [
+    {
+     "doc_id": "syn-d-0242",
+     "grade": 0,
+     "trap": true,
+     "primary_issue": "icra_haczedilmezlik",
+     "doc_kind": "full",
+     "domain": "icra"
+    },
+    {
+     "doc_id": "syn-d-0073",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "aile_nafaka",
+     "doc_kind": "full",
+     "domain": "aile"
+    },
+    {
+     "doc_id": "syn-d-0304",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "aile_nafaka",
+     "doc_kind": "full",
+     "domain": "aile"
+    },
+    {
+     "doc_id": "syn-d-0142",
+     "grade": 0,
+     "trap": true,
+     "primary_issue": "icra_haczedilmezlik",
+     "doc_kind": "full",
+     "domain": "icra"
+    },
+    {
+     "doc_id": "syn-d-0048",
+     "grade": 0,
+     "trap": true,
+     "primary_issue": "icra_haczedilmezlik",
+     "doc_kind": "full",
+     "domain": "icra"
+    }
+   ],
+   "failed": true
+  },
+  {
+   "query_id": "syn-q-0148",
+   "group": "lexical_trap",
+   "text": "ayıplı olduğu iddiası, ayıp nedeniyle indirim talebi, satıcı",
+   "query_type": "concept",
+   "relevant_issues": {
+    "tuketici_ayipli": 2
+   },
+   "trap_issues": [
+    "kira_ihtiyac"
+   ],
+   "ndcg10": 1.0,
+   "first_rel_hybrid": 1,
+   "first_rel_bm25": 1,
+   "first_rel_dense": 1,
+   "n_rel_top10": 10,
+   "n_trap_top10": 0,
+   "wrong_issues_top10": [],
+   "wrong_domain_top10": 0,
+   "top5": [
+    {
+     "doc_id": "syn-d-0089",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "tuketici_ayipli",
+     "doc_kind": "full",
+     "domain": "tuketici"
+    },
+    {
+     "doc_id": "syn-d-0169",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "tuketici_ayipli",
+     "doc_kind": "full",
+     "domain": "tuketici"
+    },
+    {
+     "doc_id": "syn-d-0138",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "tuketici_ayipli",
+     "doc_kind": "full",
+     "domain": "tuketici"
+    },
+    {
+     "doc_id": "syn-d-0135",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "tuketici_ayipli",
+     "doc_kind": "full",
+     "domain": "tuketici"
+    },
+    {
+     "doc_id": "syn-d-0248",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "tuketici_ayipli",
+     "doc_kind": "full",
+     "domain": "tuketici"
+    }
+   ],
+   "failed": false
+  },
+  {
+   "query_id": "syn-q-0150",
+   "group": "lexical_trap",
+   "text": "tespit davasında bedelin belirlenmesi ve emsal, yeni dönem",
+   "query_type": "concept",
+   "relevant_issues": {
+    "kira_tespit": 2
+   },
+   "trap_issues": [
+    "icra_menfi_tespit"
+   ],
+   "ndcg10": 0.9216017310213247,
+   "first_rel_hybrid": 1,
+   "first_rel_bm25": 1,
+   "first_rel_dense": 1,
+   "n_rel_top10": 9,
+   "n_trap_top10": 1,
+   "wrong_issues_top10": [
+    [
+     "icra_menfi_tespit",
+     1
+    ]
+   ],
+   "wrong_domain_top10": 1,
+   "top5": [
+    {
+     "doc_id": "syn-d-0236",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_tespit",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0177",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_tespit",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0249",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_tespit",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0029",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_tespit",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0268",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_tespit",
+     "doc_kind": "full",
+     "domain": "kira"
+    }
+   ],
+   "failed": false
+  },
+  {
+   "query_id": "syn-q-0151",
+   "group": "lexical_trap",
+   "text": "tespit talebi, bedelin hakkaniyete göre belirlenmesi, kiralanan",
+   "query_type": "concept",
+   "relevant_issues": {
+    "kira_tespit": 2
+   },
+   "trap_issues": [
+    "icra_menfi_tespit"
+   ],
+   "ndcg10": 0.9363792118010482,
+   "first_rel_hybrid": 1,
+   "first_rel_bm25": 1,
+   "first_rel_dense": 1,
+   "n_rel_top10": 9,
+   "n_trap_top10": 0,
+   "wrong_issues_top10": [
+    [
+     "kira_temerrut",
+     1
+    ]
+   ],
+   "wrong_domain_top10": 0,
+   "top5": [
+    {
+     "doc_id": "syn-d-0029",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_tespit",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0177",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_tespit",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0268",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_tespit",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0276",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_tespit",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0236",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_tespit",
+     "doc_kind": "full",
+     "domain": "kira"
+    }
+   ],
+   "failed": false
+  },
+  {
+   "query_id": "syn-q-0152",
+   "group": "lexical_trap",
+   "text": "bedelin tespiti davası, bilirkişi raporu ve emsal karşılaştırması",
+   "query_type": "concept",
+   "relevant_issues": {
+    "kira_tespit": 2
+   },
+   "trap_issues": [
+    "icra_menfi_tespit"
+   ],
+   "ndcg10": 0.7097402150304355,
+   "first_rel_hybrid": 1,
+   "first_rel_bm25": 6,
+   "first_rel_dense": 1,
+   "n_rel_top10": 7,
+   "n_trap_top10": 3,
+   "wrong_issues_top10": [
+    [
+     "icra_menfi_tespit",
+     3
+    ]
+   ],
+   "wrong_domain_top10": 3,
+   "top5": [
+    {
+     "doc_id": "syn-d-0243",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_tespit",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0195",
+     "grade": 0,
+     "trap": true,
+     "primary_issue": "icra_menfi_tespit",
+     "doc_kind": "full",
+     "domain": "icra"
+    },
+    {
+     "doc_id": "syn-d-0029",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_tespit",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0236",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_tespit",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0273",
+     "grade": 0,
+     "trap": true,
+     "primary_issue": "icra_menfi_tespit",
+     "doc_kind": "full",
+     "domain": "icra"
+    }
+   ],
+   "failed": false
+  },
+  {
+   "query_id": "syn-q-0154",
+   "group": "lexical_trap",
+   "text": "iade başvurusunun süresi ve reddi, internetten alışveriş",
+   "query_type": "concept",
+   "relevant_issues": {
+    "tuketici_cayma": 2
+   },
+   "trap_issues": [
+    "is_iseiade"
+   ],
+   "ndcg10": 0.933745776545611,
+   "first_rel_hybrid": 1,
+   "first_rel_bm25": 1,
+   "first_rel_dense": 1,
+   "n_rel_top10": 9,
+   "n_trap_top10": 1,
+   "wrong_issues_top10": [
+    [
+     "is_iseiade",
+     1
+    ]
+   ],
+   "wrong_domain_top10": 1,
+   "top5": [
+    {
+     "doc_id": "syn-d-0007",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "tuketici_cayma",
+     "doc_kind": "full",
+     "domain": "tuketici"
+    },
+    {
+     "doc_id": "syn-d-0156",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "tuketici_cayma",
+     "doc_kind": "full",
+     "domain": "tuketici"
+    },
+    {
+     "doc_id": "syn-d-0163",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "tuketici_cayma",
+     "doc_kind": "full",
+     "domain": "tuketici"
+    },
+    {
+     "doc_id": "syn-d-0288",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "tuketici_cayma",
+     "doc_kind": "full",
+     "domain": "tuketici"
+    },
+    {
+     "doc_id": "syn-d-0046",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "tuketici_cayma",
+     "doc_kind": "full",
+     "domain": "tuketici"
+    }
+   ],
+   "failed": false
+  },
+  {
+   "query_id": "syn-q-0155",
+   "group": "lexical_trap",
+   "text": "süresi içinde iade talep edilmesine rağmen iadenin kabul edilmemesi, satıcı",
+   "query_type": "concept",
+   "relevant_issues": {
+    "tuketici_cayma": 2
+   },
+   "trap_issues": [
+    "is_iseiade"
+   ],
+   "ndcg10": 1.0,
+   "first_rel_hybrid": 1,
+   "first_rel_bm25": 1,
+   "first_rel_dense": 1,
+   "n_rel_top10": 10,
+   "n_trap_top10": 0,
+   "wrong_issues_top10": [],
+   "wrong_domain_top10": 0,
+   "top5": [
+    {
+     "doc_id": "syn-d-0156",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "tuketici_cayma",
+     "doc_kind": "full",
+     "domain": "tuketici"
+    },
+    {
+     "doc_id": "syn-d-0254",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "tuketici_cayma",
+     "doc_kind": "full",
+     "domain": "tuketici"
+    },
+    {
+     "doc_id": "syn-d-0163",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "tuketici_cayma",
+     "doc_kind": "full",
+     "domain": "tuketici"
+    },
+    {
+     "doc_id": "syn-d-0091",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "tuketici_cayma",
+     "doc_kind": "full",
+     "domain": "tuketici"
+    },
+    {
+     "doc_id": "syn-d-0046",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "tuketici_cayma",
+     "doc_kind": "full",
+     "domain": "tuketici"
+    }
+   ],
+   "failed": false
+  },
+  {
+   "query_id": "syn-q-0156",
+   "group": "lexical_trap",
+   "text": "ihtiyacın samimi ve zorunlu olması, ihtiyaç iddiasının ispatı",
+   "query_type": "concept",
+   "relevant_issues": {
+    "kira_ihtiyac": 2
+   },
+   "trap_issues": [
+    "aile_nafaka"
+   ],
+   "ndcg10": 0.933745776545611,
+   "first_rel_hybrid": 1,
+   "first_rel_bm25": 1,
+   "first_rel_dense": 1,
+   "n_rel_top10": 9,
+   "n_trap_top10": 1,
+   "wrong_issues_top10": [
+    [
+     "aile_nafaka",
+     1
+    ]
+   ],
+   "wrong_domain_top10": 1,
+   "top5": [
+    {
+     "doc_id": "syn-d-0106",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_ihtiyac",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0075",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_ihtiyac",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0039",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_ihtiyac",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0031",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_ihtiyac",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0299",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_ihtiyac",
+     "doc_kind": "full",
+     "domain": "kira"
+    }
+   ],
+   "failed": false
+  },
+  {
+   "query_id": "syn-q-0157",
+   "group": "lexical_trap",
+   "text": "ihtiyaç iddiasının gerçek olup olmadığı, zorunlu ihtiyaç, konut",
+   "query_type": "concept",
+   "relevant_issues": {
+    "kira_ihtiyac": 2
+   },
+   "trap_issues": [
+    "aile_nafaka"
+   ],
+   "ndcg10": 1.0,
+   "first_rel_hybrid": 1,
+   "first_rel_bm25": 1,
+   "first_rel_dense": 1,
+   "n_rel_top10": 10,
+   "n_trap_top10": 0,
+   "wrong_issues_top10": [],
+   "wrong_domain_top10": 0,
+   "top5": [
+    {
+     "doc_id": "syn-d-0106",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_ihtiyac",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0075",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_ihtiyac",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0039",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_ihtiyac",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0031",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_ihtiyac",
+     "doc_kind": "full",
+     "domain": "kira"
+    },
+    {
+     "doc_id": "syn-d-0164",
+     "grade": 2,
+     "trap": false,
+     "primary_issue": "kira_ihtiyac",
+     "doc_kind": "full",
+     "domain": "kira"
+    }
+   ],
+   "failed": false
+  }
+ ]
+}

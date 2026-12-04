@@ -1,0 +1,43 @@
+# Virtual environment
+.venv/
+
+# Data (raw, processed, synthetic) - never commit
+data/*
+!data/README.md
+
+# Large artifacts: embeddings, indexes, model caches
+*.npy
+*.npz
+*.faiss
+*.index
+*.pkl
+models/
+.cache/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Reports: keep markdown/figures, ignore raw run dumps
+reports/runs/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Sample thesis from the advisor (contains another student's personal data) - not committed
+thesis/ornek.pdf
+thesis/ornek.pdf.PDF
+
+# Personal data for the ara rapor and the personal build (never committed)
+thesis/ara_rapor_kisisel.json
+reports/private/
+# University logo extracted from the advisor's sample
+thesis/logo.png
